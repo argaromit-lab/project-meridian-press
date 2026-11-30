@@ -1,9 +1,9 @@
 /* Authored display copy. Evidence and editorial classifications are in ledger.json. */
 window.EDITION = {
   leads: [
-    {id:1,place:'EUROPE · SPAIN',status:'CONFIRMED',source:'Reuters',time:'23:54 UTC update',scene:'spain',metric:'186 SEATS',metricLabel:'PP + VOX · 176 NEEDED FOR A MAJORITY',title:'Spain swings right;\nVox holds the key',fact:'PP 134 + Vox 52; Sánchez concedes.\nA coalition could put the far right in government.'},
-    {id:2,place:'MIDDLE EAST · HORMUZ',status:'CLAIM',source:'Al Jazeera',time:'29 Nov UTC report',scene:'hormuz',metric:'3 TANKERS',metricLabel:'IRGC SAYS MINES HIT SHIPS · UNVERIFIED',title:'Iran claims tankers\nstruck in Hormuz',fact:'Iran’s Guards say three tankers hit mines.\nNo independent verification of the claim.'},
-    {id:3,place:'E. EUROPE · KYIV',status:'REPORTED',source:'Kyiv Independent / Al Jazeera',time:'10:25 offer · 12:44 drones UTC',scene:'kyiv',metric:'101 / 140',metricLabel:'DRONES DOWNED · UKRAINE AIR FORCE SAYS',title:'Zelensky offers a\nfront-line ceasefire',fact:'Kyiv is ready to halt at the current front line.\nA “very big compromise”; no ceasefire agreed.'}
+    {id:1,place:'EUROPE · SPAIN',status:'CONFIRMED',source:'Reuters',time:'23:54 UTC update',scene:'spain',metric:'186 SEATS',title:'Spain swings right;\nVox holds the key',fact:'PP 134 + Vox 52; a majority needs 176.\nSánchez concedes; Vox could enter government.'},
+    {id:2,place:'MIDDLE EAST · HORMUZ',status:'CLAIM',source:'Al Jazeera',time:'29 Nov UTC report',scene:'hormuz',metric:'3 TANKERS',title:'Iran claims tankers\nstruck in Hormuz',fact:'Iran’s Guards say three tankers hit mines.\nNo independent verification of the claim.'},
+    {id:3,place:'E. EUROPE · KYIV',status:'REPORTED',source:'Kyiv Independent / Al Jazeera',time:'10:25 offer · 12:44 drones UTC',scene:'kyiv',metric:'101 / 140',title:'Zelensky offers a\nfront-line ceasefire',fact:'Air Force: 101 of 140 drones downed.\nZelensky: halt at current line; no deal.'}
   ],
   cards: [
     {id:4,place:'DR CONGO',status:'OFFICIAL',source:'Reuters',time:'11:55 report',scene:'health',metric:'6,025 DEAD',title:'Ebola toll passes\n6,000 in DR Congo',fact:'Sunday tally report: 12,254 cases.'},

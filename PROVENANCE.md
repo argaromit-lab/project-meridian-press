@@ -1,8 +1,9 @@
 # Artifact provenance
 
-The upgraded composition, CSS, display copy and thirteen vector scenes were
-authored through native file edits inside this original repository. No source
-file, reference image or artwork was copied into it from another folder.
+The current composition, CSS, display copy and thirteen story-specific vector
+scenes were authored through native file edits inside this original repository.
+No source file, reference image or artwork was copied into it from another
+folder. The ten secondary-report illustrations are purpose-drawn portrait SVGs.
 `entry.png` is rendered from `index.html` and `edition.js`, rather than generated
 by a separate image model or assembled from competitors' pixels.
 

@@ -8,10 +8,11 @@ A dated, attributed visual digest of Sunday 29 November 2026. The broadsheet
 distinguishes reported facts, official statements and disputed claims, with a
 locator map and an explicit check against adjacent-day stories.
 
-The upgraded edition contains 46 reports across 12 regions and 34 reporting
-fields: three equal illustrated leads, ten medium reports, and a lower atlas
-beside two columns of sourced briefs. See `VALIDATION.md` for executed checks
-and the local critic threshold that remains unmet.
+The edition contains 46 reports across 12 regions and 34 reporting fields.
+Three illustrated leads carry the main hierarchy; ten secondary reports use
+larger type and story-specific art. The locator shares a row with the last
+secondary story, followed by 33 sourced briefs in three columns. See
+`VALIDATION.md` for deterministic checks and the local critic results.
 
 ## Run it
 

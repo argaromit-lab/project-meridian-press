@@ -14,20 +14,20 @@
 body{font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#DCEEFF;color:var(--ink)}
 main{position:relative;width:2048px;height:2048px}h1,h2,p{margin:0}h1,h2{text-wrap:balance}p{text-wrap:pretty}
 header,.leads,.medium,.lower,footer{position:absolute;left:28px;right:28px}
-header{top:9px;height:301px;border-top:5px solid var(--ink)}
-h1{--slop-allow:multicolor-heading mixed-style-headline;font-family:Playfair,Georgia,serif;font-size:98px;font-weight:700;line-height:1.4;letter-spacing:-.025em;white-space:nowrap;text-align:center;height:137px}
+header{top:0;height:306px;border-top:5px solid var(--ink)}
+h1{--slop-allow:multicolor-heading mixed-style-headline;font-family:Playfair,Georgia,serif;font-size:116px;font-weight:700;line-height:1.35;letter-spacing:-.025em;white-space:nowrap;text-align:center;height:157px}
 h1 .month{font-family:PlayfairItalic,Georgia,serif;font-weight:400;font-style:italic;color:var(--maroon)}
-.dek{height:26px;font-size:20px;line-height:1.3;text-align:center;white-space:nowrap}
-.facts{display:grid;grid-template-columns:repeat(6,1fr);height:71px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.dek{height:25px;font-size:19px;line-height:1.3;text-align:center;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(6,1fr);height:60px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
 .factbox{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:2px 12px;border-right:1px solid var(--rule)}.factbox:last-child{border-right:0}
-.factbox strong{font-family:Oswald,Arial,sans-serif;font-size:31px;line-height:1.4;color:var(--maroon)}
-.factbox span{font-size:14px;line-height:1.35;white-space:nowrap;margin-top:3px}
-.region-strip{height:32px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.factbox strong{font-family:Oswald,Arial,sans-serif;font-size:29px;line-height:1.35;color:var(--maroon)}
+.factbox span{font-size:13px;line-height:1.35;white-space:nowrap;margin-top:2px}
+.region-strip{height:25px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .region-strip span{font-size:13px;line-height:1.3;padding:3px 11px;border-radius:12px;color:#fff;white-space:nowrap}
 .r-europe{background:#1B4F72}.r-east{background:#8E2424}.r-mideast{background:#6E3B1E}.r-africa{background:#145A32}.r-asia{background:#345078}.r-pacific{background:#165F69}.r-america{background:#59406B}
-.rail{height:30px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 13px;font-size:15px;line-height:1.35;white-space:nowrap}
+.rail{height:25px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 13px;font-size:15px;line-height:1.35;white-space:nowrap}
 .rail strong{font-family:Oswald,Arial,sans-serif;font-size:18px;letter-spacing:.025em}.rail b{color:#FFE4A3;margin-right:5px}
-.leads{top:320px;height:465px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.leads{top:316px;height:494px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .story{--slop-allow:redundant-border;border:1px solid var(--rule);background:var(--paper);padding:12px;min-width:0;min-height:0;position:relative}
 .lead{display:flex;flex-direction:column;padding:14px}
 .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;height:25px;flex:none}
@@ -36,45 +36,46 @@ h1 .month{font-family:PlayfairItalic,Georgia,serif;font-weight:400;font-style:it
 .badge{display:inline-block;color:#fff;font-size:13px;font-weight:700;line-height:1.35;white-space:nowrap;padding:4px 7px;font-style:normal}
 .OFFICIAL{background:#145A32}.CONFIRMED{background:#1B4F72}.REPORTED{background:#8E2424}.CLAIM{background:#6E3B1E}
 .art-panel{position:relative;flex:none;min-width:0;background:#203847}
-.lead .art-panel{height:222px;margin-top:7px}
+.lead .art-panel{height:184px;margin-top:7px}
 .art{display:block;width:100%;height:100%}
-.callout{position:absolute;bottom:10px;left:14px;color:#fff;max-width:calc(100% - 28px)}
-.callout strong{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:57px;line-height:1.25;display:block;white-space:nowrap}
-.callout span{font-size:14px;line-height:1.35;display:block;white-space:nowrap;color:#FFF3D6;margin-top:7px}
-.lead h2{font-family:Playfair,Georgia,serif;font-weight:700;font-size:34px;line-height:1.4;letter-spacing:-.015em;margin:7px 0 3px;min-height:95.2px}
-.summary{font-size:18.5px;line-height:1.4;white-space:nowrap}
+.callout{position:absolute;bottom:9px;left:10px;color:#fff;max-width:calc(100% - 20px);background:#102735;padding:4px 9px}
+.callout strong{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:74px;line-height:1.05;display:block;white-space:nowrap}
+.lead h2{font-family:Playfair,Georgia,serif;font-weight:700;font-size:56px;line-height:1.4;letter-spacing:-.015em;margin:7px 0 3px;min-height:156.8px}
+.summary{font-size:22px;line-height:1.4;white-space:nowrap}
 .source{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;line-height:1.35;margin-top:auto;padding-top:5px;white-space:nowrap}
 .source b{font-weight:700}.source time{color:#514C44}
-.medium{top:800px;height:505px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,245px);gap:15px 16px}
-.medium .story{display:flex;flex-direction:column}
-.medium .art-panel{height:115px}
+.medium{top:822px;height:734px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,166px) 200px;gap:12px 16px}
+.medium .story{display:grid;grid-template-columns:180px minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:12px;align-items:stretch}
+.medium .art-panel{height:100%;width:180px;min-height:140px;overflow:hidden;background:#203847}
+.medium .art{height:calc(100% - 30px);width:100%}
+.story-copy{display:flex;flex-direction:column;min-width:0;min-height:0}
 .art-labels{position:absolute;top:6px;left:6px;right:6px;display:flex;align-items:center;justify-content:space-between;gap:4px}
 .art-labels .identity{display:flex;align-items:center;gap:3px;white-space:nowrap}
 .art-labels .number{color:#fff;background:#161616;font-size:16px;line-height:1.35;padding:2px 5px}
-.art-labels .metric{font-family:Oswald,Arial,sans-serif;font-size:16px;font-weight:700;line-height:1.35;color:#161616;background:#fff;padding:2px 6px}
-.art-labels .badge{font-size:12px;line-height:1.35;padding:3px 5px}
-.medium h2{font-family:Playfair,Georgia,serif;font-size:23px;font-weight:700;line-height:1.35;letter-spacing:-.01em;margin:3px 0 2px;min-height:62.1px}
-.keyfact{font-size:14px;line-height:1.35;white-space:nowrap}
-.medium .source{font-size:12px;line-height:1.35;padding-top:1px;gap:4px}
-.lower{top:1320px;height:620px;border-top:3px solid var(--ink)}
-.lower-heading{height:42px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.scene-metric{position:absolute;left:0;right:0;bottom:0;height:30px;display:flex;align-items:center;justify-content:center;background:#203847;color:#fff;font-family:Oswald,Arial,sans-serif;font-size:21px;font-weight:700;line-height:1.3;white-space:nowrap}
+.art-labels .badge{font-size:13px;line-height:1.35;padding:3px 5px}
+.medium article h2{font-family:Playfair,Georgia,serif;font-size:34px;font-weight:700;line-height:1.35;letter-spacing:-.015em;margin:0 0 2px;min-height:91.8px}
+.keyfact{font-size:18px;line-height:1.35;white-space:nowrap}
+.medium .source{font-size:14px;line-height:1.35;padding-top:1px;gap:4px}
+.medium [data-story="13"]{grid-template-columns:210px minmax(0,1fr)}
+.medium [data-story="13"] .art-panel{width:210px}
+.medium [data-story="13"] .scene-metric{font-size:19px}
+.lower{top:1558px;height:392px;border-top:3px solid var(--ink)}
+.lower-heading{height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .lower-heading h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.25}
 .lower-heading p{font-size:16px;line-height:1.35;white-space:nowrap}
-.lower-grid{display:grid;grid-template-columns:38fr 62fr;gap:20px;height:575px}
-.mapcard{padding:16px;display:flex;flex-direction:column}
-.mapcard h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.25}
-.mapintro{font-size:15px;line-height:1.4;margin-top:5px}
-.atlas{display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:10px;margin-top:14px;align-items:start}
-.world{--slop-allow:redundant-border;display:block;width:100%;height:322px;background:#DCEEFF;border:1px solid #ACBEBC}
-.map-key{display:flex;flex-direction:column;gap:0;font-size:15px;line-height:1.4}
-.map-key span{height:24.75px;display:flex;align-items:baseline;gap:7px;white-space:nowrap}
-.map-key b{font-family:Oswald,Arial,sans-serif;font-size:17px;min-width:19px;color:var(--maroon)}
-.map-detail{margin-top:10px;padding-top:10px;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:15px;line-height:1.5}
-.map-detail strong{display:block;font-family:Oswald,Arial,sans-serif;font-size:22px;line-height:1.3;margin-bottom:3px}
-.mapnote{font-size:14px;line-height:1.45;margin-top:auto;padding-top:8px}
-.brief-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;min-width:0}
+.medium .mapcard{grid-column:2 / 4;grid-row:4;padding:12px;display:grid;grid-template-columns:365px minmax(0,1fr);gap:16px;align-items:center}
+.map-info{min-width:0;display:flex;flex-direction:column;height:174px}
+.mapcard h2{font-family:Playfair,Georgia,serif;font-size:26px;line-height:1.2}
+.mapintro{font-size:13px;line-height:1.35;margin-top:2px}
+.world{--slop-allow:redundant-border;display:block;width:365px;height:174px;background:#DCEEFF;border:1px solid #ACBEBC}
+.map-key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px 7px;font-size:13px;line-height:1.25;margin-top:3px}
+.map-key span{height:20px;display:flex;align-items:baseline;gap:4px;white-space:nowrap}
+.map-key b{font-family:Oswald,Arial,sans-serif;font-size:15px;min-width:16px;color:var(--maroon)}
+.mapnote{font-size:11px;line-height:1.3;margin-top:auto;padding-top:3px}
+.brief-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;min-width:0}
 .brief-column{min-width:0}
-.brief{height:33.65px;display:flex;align-items:center;gap:5px;border-bottom:1px solid #DCD4C6;white-space:nowrap;min-width:0}
+.brief{height:31.6px;display:flex;align-items:center;gap:5px;border-bottom:1px solid #DCD4C6;white-space:nowrap;min-width:0}
 .brief .id{font-family:Oswald,Arial,sans-serif;font-size:20px;line-height:1.35;min-width:24px;color:var(--maroon)}
 .brief .copy{font-size:21px;line-height:1.35;letter-spacing:-.025em;white-space:nowrap}
 .brief .copy strong{font-weight:700}
@@ -96,7 +97,7 @@ svg text{font-family:Inter,Arial,sans-serif}
 <main id="page">
 <header>
   <h1 data-slop-allow="multicolor-heading mixed-style-headline">Sunday 29 <span class="month">November</span> 2026</h1>
-  <p class="dek">Spain swings right. Iran claims ships hit mines. Kyiv offers a ceasefire. The world’s Sunday, with sources.</p>
+  <p class="dek">From conflict zones to ballots and orbit, 46 sourced reports mark the day.</p>
   <div class="facts">
     <div class="factbox"><strong>186 SEATS</strong><span>Spain · PP + Vox · Reuters</span></div>
     <div class="factbox"><strong>3 TANKERS</strong><span>Hormuz · Iran’s claim · Al Jazeera</span></div>
@@ -111,10 +112,10 @@ svg text{font-family:Inter,Arial,sans-serif}
   <div class="rail"><strong>THE DAY IN UTC</strong><span><b>06:25</b>NZ coalition report</span><span><b>10:25</b>Kyiv offer reported</span><span><b>15:47</b>Cygnus launch</span><span><b>21:21</b>Shenzhou lands</span><span><b>23:54</b>Spain update</span></div>
 </header>
 <section class="leads" id="leads" aria-label="Three lead reports"></section>
-<section class="medium" id="medium" aria-label="Ten further illustrated reports"></section>
+<section class="medium" id="medium" aria-label="Ten further illustrated reports and a world locator"></section>
 <section class="lower">
-  <div class="lower-heading"><h2>Also on Sunday</h2><p>33 more reports · each line names its source · event locations and reporting origins on the map</p></div>
-  <div class="lower-grid"><aside class="story mapcard" id="locator" aria-label="World locator"></aside><div class="brief-columns" id="briefs"></div></div>
+  <div class="lower-heading"><h2>Also on Sunday</h2><p>33 more reports · each line names its source · editorial drawings above</p></div>
+  <div class="brief-columns" id="briefs"></div>
 </section>
 <footer>
   <div class="date-label">DATE CHECK<span>UTC edition</span></div>
@@ -193,10 +194,26 @@ function scene(name){
   }
   return art(b,name);
 }
+function portraitScene(name){
+  const base={
+    health:'<path d="M0 0H180V110H0Z" fill="#BFE5D4"/><circle cx="145" cy="20" r="11" fill="#FFF0BF"/><path d="M0 56L28 35L47 54L76 29L103 56L135 36L180 57V110H0Z" fill="#6BA68F"/><path d="M15 49L77 32L139 51V95H15Z" fill="#E5D8B5"/><path d="M8 50L76 23L147 46L140 54L76 34L14 59Z" fill="#16705D"/><path d="M31 62H59V95H31ZM75 57H105V79H75Z" fill="#315B62"/><path d="M116 55H138V78H116Z" fill="#FFF8E4"/><path d="M127 59V74M120 66H134" stroke="#B91C1C" stroke-width="5"/><path d="M0 101Q80 85 180 99V110H0Z" fill="#73977B"/><path d="M150 61h17v29h-17z" fill="#F6F8E9"/><path d="M158 65v18m-6-9h12" stroke="#B91C1C" stroke-width="4"/>',
+    myanmar:'<path d="M0 0H180V110H0Z" fill="#F5C67E"/><circle cx="26" cy="21" r="12" fill="#FFE4A3"/><path d="M0 54L24 35L45 55L72 31L101 57L132 35L180 58V110H0Z" fill="#9C816B"/><path d="M18 52L77 39L126 56L111 92H14Z" fill="#EDBA8F" stroke="#5B4E42" stroke-width="2"/><path d="M12 50L70 24L129 47L123 56L71 34L15 60Z" fill="#A83F32"/><path d="M35 60h20v25H35zm36-3h21v32H71z" fill="#3D4D50"/><path d="M139 81l9-22 9 15 8-24 15 32z" fill="#D56D33"/><path d="M147 83l8-13 9 13z" fill="#FFC55D"/><path d="M139 52q-8-12 3-20t18 1q16 8 5 20" fill="#777271"/>',
+    swiss:'<path d="M0 0H180V110H0Z" fill="#DCEEFF"/><path d="M0 66L24 38L39 59L62 23L88 63L112 37L140 65L161 31L180 54V110H0Z" fill="#829EAA"/><path d="M16 50L24 38L33 51L24 47ZM54 35L62 23L72 41L63 34Z" fill="#FFF9EB"/><path d="M18 63H109V94H18Z" fill="#D9C29D" stroke="#53676A"/><path d="M28 59H101V65H28Z" fill="#F5E8C6"/><path d="M62 59V48q8-16 16 0v11" fill="#6B9181"/><path d="M126 55h40v34h-40z" fill="#1D4ED8"/><path d="M130 60h32v23h-32z" fill="#FFF6DA"/><path d="M138 71l6 6 12-14" fill="none" stroke="#047857" stroke-width="4"/><path d="M144 55v-18" stroke="#253C49" stroke-width="2"/><path d="M146 38h25v18h-25z" fill="#B91C1C"/><path d="M158 41v12m-6-6h12" stroke="#fff" stroke-width="4"/>',
+    nuclear:'<path d="M0 0H180V110H0Z" fill="#DCEEFF"/><path d="M0 55L27 34L47 53L76 28L101 53L132 34L180 59V110H0Z" fill="#6A9C8B"/><path d="M0 78H180V110H0Z" fill="#327A9C"/><path d="M11 76H169V91H11Z" fill="#B8C6B8"/><path d="M36 76V51q0-21 17-21t17 21v25zm60 0V49q0-22 17-22t17 22v27z" fill="#EDF1E6" stroke="#5E7E7E" stroke-width="2"/><path d="M46 55h15m45-2h15" stroke="#B1C9C6" stroke-width="2"/><path d="M147 34v52m-14-31h29m-25-12h22m-25 26h23" stroke="#2D5D6E" stroke-width="2"/>',
+    cygnus:'<path d="M0 0H180V110H0Z" fill="#142D4E"/><path d="M-10 91Q72 41 195 71V115H-10Z" fill="#1D5E9E"/><path d="M-10 91Q72 41 195 71" fill="none" stroke="#ADE1EB" stroke-width="4"/><path d="M15 89l22-13 20 4 19-12 19 12 18-9 22 12" fill="none" stroke="#6BA495" stroke-width="6"/><path d="M38 18h34v40H38zm70 16h34v40h-34z" fill="#3F78A0" stroke="#E8CE8F" stroke-width="2"/><path d="M46 18v40m10-40v40m60 16V34m10 34V34" stroke="#D7C58E"/><path d="M76 27l16-9 30 7 8 16-15 18-31-5-11-13z" fill="#DCE3DE" stroke="#152E47" stroke-width="2"/><path d="M89 24v31m11-31v31" stroke="#8DA5AD" stroke-width="2"/><path d="M89 17l5-8 7 8" fill="#C0D6D7"/>',
+    landing:'<path d="M0 0H180V110H0Z" fill="#8FB6C9"/><path d="M0 72L29 62L54 69L78 58L108 71L137 61L180 74V110H0Z" fill="#B0997F"/><path d="M0 88Q75 74 180 86V110H0Z" fill="#C9AF83"/><path d="M52 44Q56 8 90 9Q125 8 131 44Q119 35 110 43Q99 35 89 43Q79 35 68 44Q59 36 52 44Z" fill="#F9F3DE" stroke="#8E5F51" stroke-width="1.5"/><path d="M63 42l28 30m15-30L92 72m-4-30v31" stroke="#6F6961"/><path d="M79 70h25l7 15q-19 8-38 0z" fill="#756A62" stroke="#2C4854" stroke-width="2"/><path d="M34 92h12v10H34zm27-3h12v13H61zm75 2h12v11h-12z" fill="#2B6A97"/><circle cx="40" cy="90" r="4" fill="#CD986E"/><circle cx="67" cy="86" r="4" fill="#CD986E"/><circle cx="142" cy="88" r="4" fill="#CD986E"/>',
+    tennis:'<path d="M0 0H180V110H0Z" fill="#E6F4EA"/><path d="M0 44H180V110H0Z" fill="#2368A3"/><path d="M27 109L53 49H163L183 109M38 80h139m-111-31l-22 60m79-60l22 60" stroke="#DCEEFF" stroke-width="2" fill="none"/><path d="M12 24h28l-3 20q-3 10-11 12-10-3-12-12z" fill="#F2C868" stroke="#7A6944" stroke-width="2"/><path d="M26 56v14m-11 3h23" stroke="#D9BA73" stroke-width="5"/><path d="M21 29v14m10-14v14" stroke="#FFF0BA" stroke-width="2"/><path d="M126 40h6v18h-6z" fill="#fff"/><path d="M127 58h4l8 9h-20z" fill="#F2C868"/><path d="M131 39v-8m-7-4l7-5 8 5-8 4z" fill="#F2C868"/><path d="M108 24h40m-20-12v12" stroke="#fff" stroke-width="2"/><circle cx="93" cy="45" r="4" fill="#ECD44B"/>',
+    racing:'<path d="M0 0H180V110H0Z" fill="#24334B"/><path d="M0 42H180V110H0Z" fill="#5B6670"/><path d="M0 80Q70 61 180 49v61H0z" fill="#323E4B"/><path d="M0 95l180-30" stroke="#F4E8C9" stroke-width="3"/><path d="M9 85L54 71l45 3 19 12-7 13H13z" fill="#4C7F86" stroke="#152E40" stroke-width="2"/><path d="M42 73l16-15h26l13 16z" fill="#172B3B"/><path d="M51 71l11-10h18l9 10z" fill="#7BA6AA"/><ellipse cx="67" cy="61" rx="7" ry="5" fill="#F2C452"/><circle cx="31" cy="98" r="10" fill="#152736" stroke="#8BA7AD" stroke-width="2"/><circle cx="99" cy="95" r="10" fill="#152736" stroke="#8BA7AD" stroke-width="2"/><path d="M129 4v35m0-35h28m-21 0v35" stroke="#A5B4B6" stroke-width="2"/><circle cx="136" cy="13" r="4" fill="#FFF1C7"/><circle cx="149" cy="13" r="4" fill="#FFF1C7"/>',
+    strikes:'<path d="M0 0H180V110H0Z" fill="#DCEEFF"/><path d="M0 63L27 45L50 63L77 41L101 64L127 44L150 61L180 50V110H0Z" fill="#8DA6A9"/><path d="M15 50h34v47H15zm43-13h35v60H58zm47 24h31v36h-31zm40-10h27v46h-27z" fill="#5A7583" stroke="#243E4E" stroke-width="2"/><path d="M68 40L63 53L75 62L67 78L82 94" fill="none" stroke="#263D4C" stroke-width="3"/><path d="M100 97l10-25 8 15 10-20 13 31z" fill="#D7703F"/><path d="M108 99l10-16 9 16z" fill="#FAD49A"/><path d="M0 103Q70 90 180 101v9H0z" fill="#746A62"/>',
+    oil:'<path d="M0 0H180V110H0Z" fill="#FFF3D6"/><circle cx="145" cy="24" r="14" fill="#FFE4A3"/><path d="M0 63Q42 45 83 63Q128 45 180 61V110H0Z" fill="#C99A62"/><path d="M13 94h90M31 92L58 46l25 46M58 47V34m-29 15l66-19 6 12-62 17z" fill="none" stroke="#2C3F47" stroke-width="5"/><path d="M91 48l17 44m-8 2h22" stroke="#2C3F47" stroke-width="3"/><path d="M123 57q0-12 12-12h26q12 0 12 12v36h-50z" fill="#D8DECF" stroke="#536A6E" stroke-width="2"/><path d="M128 53h40m-39 12v28m13-30v30m13-30v30m12-27v27" stroke="#9DB2B0" stroke-width="2"/><path d="M0 104h180" stroke="#8A795C" stroke-width="5"/>'
+  }[name];
+  return `<svg class="art portrait" role="img" aria-label="${esc(name)} editorial drawing" viewBox="0 0 180 110" xmlns="http://www.w3.org/2000/svg"><g stroke-linecap="round" stroke-linejoin="round">${base}</g></svg>`;
+}
 function card(d,lead){
   const number=String(d.id).padStart(2,'0');
-  const panel=lead?`<div class="art-panel">${scene(d.scene)}<div class="callout"><strong>${esc(d.metric)}</strong><span>${esc(d.metricLabel)}</span></div></div>`:`<div class="art-panel">${scene(d.scene)}<div class="art-labels"><span class="identity"><b class="number">${number}</b><b class="metric">${esc(d.metric)}</b></span><span class="badge ${d.status}">${d.status}</span></div></div>`;
-  return `<article class="story ${lead?'lead':''}" data-story="${d.id}" aria-label="${esc(d.place)}: ${esc(d.title.replace(/\n/g,' '))}">${lead?`<div class="meta"><span class="place"><b class="number">${number}</b>${esc(d.place)}</span><span class="badge ${d.status}">${d.status}</span></div>`:''}${panel}<h2>${lines(d.title)}</h2><p class="${lead?'summary':'keyfact'}">${lines(d.fact)}</p><div class="source"><b>${esc(d.source)}</b><time>${esc(d.time)}${lead?'':' UTC'}</time></div></article>`;
+  const panel=lead?`<div class="art-panel">${scene(d.scene)}<div class="callout"><strong>${esc(d.metric)}</strong></div></div>`:`<div class="art-panel">${portraitScene(d.scene)}<div class="art-labels"><b class="number">${number}</b><span class="badge ${d.status}">${d.status}</span></div><strong class="scene-metric">${esc(d.metric)}</strong></div>`;
+  const copy=`<h2>${lines(d.title)}</h2><p class="${lead?'summary':'keyfact'}">${lines(d.fact)}</p><div class="source"><b>${esc(d.source)}</b><time>${esc(d.time)}${lead?'':' UTC'}</time></div>`;
+  return `<article class="story ${lead?'lead':''}" data-story="${d.id}" aria-label="${esc(d.place)}: ${esc(d.title.replace(/\n/g,' '))}">${lead?`<div class="meta"><span class="place"><b class="number">${number}</b>${esc(d.place)}</span><span class="badge ${d.status}">${d.status}</span></div>`:''}${panel}${lead?copy:`<div class="story-copy">${copy}</div>`}</article>`;
 }
 function map(){
   const project=([lon,lat])=>[12+(lon+180)/360*436,12+(83-lat)/143*191];
@@ -208,13 +225,12 @@ function map(){
   const offsets=[[-29,-9],[31,18],[19,-23],[-3,26],[-18,25],[-1,-28],[24,8],[-12,-6],[18,-23],[-13,21],[-16,0],[-8,10],[22,-19]];
   E.locations.slice(0,13).forEach((ll,i)=>{const [x,y]=project(ll),[dx,dy]=offsets[i],cx=x+dx,cy=y+dy;b+=`<path d="M${x} ${y}L${cx} ${cy}" stroke="#7B2828" stroke-width="1.6"/><circle cx="${x}" cy="${y}" r="2.1" fill="#8E2424"/><circle data-pin="${i+1}" cx="${cx}" cy="${cy}" r="11.3" fill="#8E2424" stroke="#fff" stroke-width="1.7"/><text x="${cx}" y="${cy+4.4}" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">${i+1}</text>`;});
   const key=['Spain','Hormuz','Kyiv offer','DR Congo','Myanmar','Swiss vote','Taiwan','Florida launch','China landing','Bologna','Qatar GP','Ukraine strikes','OPEC+ / Riyadh'];
-  return `<h2>Where it happened</h2><p class="mapintro">Numbered pins 1–13 · report dots 14–46</p><div class="atlas"><svg class="world" viewBox="0 0 460 223" role="img" aria-label="Geographic world map: thirteen numbered pins and thirty-three report dots" xmlns="http://www.w3.org/2000/svg">${b}</svg><div class="map-key">${key.map((s,i)=>`<span><b>${String(i+1).padStart(2,'0')}</b>${esc(s)}</span>`).join('')}</div></div><div class="map-detail"><p><strong>13 illustrated reports</strong>Pictures identify the lead events.<br>Scenes are editorial drawings.</p><p><strong>33 additional reports</strong>Dots locate the briefs at right.<br>Some share the same location.</p></div><p class="mapnote">Times UTC; report/update = publication. Sunday reports can cover earlier events.<br>Pin 13 uses Riyadh as a locator for the OPEC+ video meeting.</p>`;
+  return `<aside class="story mapcard" id="locator" aria-label="World locator"><svg class="world" viewBox="0 0 460 223" role="img" aria-label="Geographic world map: thirteen numbered pins and thirty-three report dots" xmlns="http://www.w3.org/2000/svg">${b}</svg><div class="map-info"><h2>Where it happened</h2><p class="mapintro">Pins 1–13 · dots 14–46 · some locations shared</p><div class="map-key">${key.map((s,i)=>`<span><b>${String(i+1).padStart(2,'0')}</b>${esc(s)}</span>`).join('')}</div><p class="mapnote">Times UTC; report/update = publication. Pin 13: Riyadh locator for video talks.<br>Sunday reports may describe earlier events. Sources and dates: ledger.</p></div></aside>`;
 }
 document.getElementById('leads').innerHTML=E.leads.map(d=>card(d,true)).join('');
-document.getElementById('medium').innerHTML=E.cards.map(d=>card(d,false)).join('');
-document.getElementById('locator').innerHTML=map();
+document.getElementById('medium').innerHTML=E.cards.map(d=>card(d,false)).join('')+map();
 function briefCopy(copy){const at=copy.indexOf(':');return at<0?esc(copy):`<strong>${esc(copy.slice(0,at+1))}</strong>${esc(copy.slice(at+1))}`;}
-document.getElementById('briefs').innerHTML=[E.briefs.slice(0,17),E.briefs.slice(17)].map(column=>`<div class="brief-column">${column.map(([id,copy,outlet,status])=>`<div class="brief" data-story="${id}"><b class="id">${id}</b><span class="copy">${briefCopy(copy)}</span><span class="outlet">· ${esc(outlet)}</span><b class="badge ${status}">${status}</b></div>`).join('')}</div>`).join('');
+document.getElementById('briefs').innerHTML=[E.briefs.slice(0,11),E.briefs.slice(11,22),E.briefs.slice(22)].map(column=>`<div class="brief-column">${column.map(([id,copy,outlet,status])=>`<div class="brief" data-story="${id}"><b class="id">${id}</b><span class="copy">${briefCopy(copy)}</span><span class="outlet">· ${esc(outlet)}</span><b class="badge ${status}">${status}</b></div>`).join('')}</div>`).join('');
 window.READY=true;
 </script>
 </body>

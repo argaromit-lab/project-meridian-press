@@ -1,6 +1,6 @@
 ---
 name: Sunday broadsheet
-description: A dated world-news image with three narrative leads and a lower atlas.
+description: One dated, attributed world-news image with three large leads and a sourced lower deck.
 colors:
   paper: "#F7F3EB"
   ink: "#161616"
@@ -10,14 +10,15 @@ colors:
   blue: "#1D4ED8"
   official: "#145A32"
   confirmed: "#1B4F72"
+  reported: "#8E2424"
   claim: "#6E3B1E"
   utc: "#203847"
 typography:
-  date: {fontFamily: Playfair, fontSize: 98px, fontWeight: 700, lineHeight: 1.4}
-  month: {fontFamily: PlayfairItalic, fontSize: 98px, fontWeight: 400, lineHeight: 1.4}
-  lead: {fontFamily: Playfair, fontSize: 34px, fontWeight: 700, lineHeight: 1.4}
-  medium: {fontFamily: Playfair, fontSize: 23px, fontWeight: 700, lineHeight: 1.35}
-  figure: {fontFamily: Oswald, fontSize: 57px, fontWeight: 700, lineHeight: 1.25}
+  date: {fontFamily: Playfair, fontSize: 116px, fontWeight: 700, lineHeight: 1.35}
+  month: {fontFamily: PlayfairItalic, fontSize: 116px, fontWeight: 400, lineHeight: 1.35}
+  lead: {fontFamily: Playfair, fontSize: 56px, fontWeight: 700, lineHeight: 1.4}
+  medium: {fontFamily: Playfair, fontSize: 34px, fontWeight: 700, lineHeight: 1.35}
+  figure: {fontFamily: Oswald, fontSize: 74px, fontWeight: 700, lineHeight: 1.05}
   body: {fontFamily: Inter, fontSize: 21px, fontWeight: 400, lineHeight: 1.35}
 spacing:
   outerX: 28px
@@ -31,46 +32,43 @@ rounded:
 
 # Sunday broadsheet
 
-The user's explicit composition governs this static image. The 2048 × 2048
-source is reduced to 1024 × 1024 with Lanczos3. It does not reflow like an app.
-The date and the three illustrated leads carry the hierarchy at thumbnail
-size; supporting facts and briefs are assessed at the full export resolution.
+This is a fixed 2048 × 2048 editorial image, not a responsive app. The final
+artifact is reduced to 1024 × 1024 with Lanczos3. A warm newsprint ground,
+Playfair headlines, Oswald figures, Inter explanations and solid epistemic
+labels establish the visual language. Four bundled font faces load locally.
 
-The masthead occupies Y 0–310: Playfair date with italic maroon November,
-one-line summary, six sourced KPI cells, twelve colored region pills, and
-THE DAY IN UTC. Oswald carries figures, Playfair carries headlines, and Inter
-carries explanations and attribution. Four local font faces are loaded.
+The masthead occupies Y 0–306: a dominant Sunday date with an italic maroon
+month, one-line editorial summary, six KPI cells, regional pills and the UTC
+chronology rail. The summary frames the edition without repeating the three
+lead headlines.
 
-Three equal lead cards occupy Y 320–785. Each has 14px padding, a numbered
-region label, solid epistemic status, a 222px atmospheric vector scene,
-an Oswald callout with an explicit meaning, a 34px two-line headline, two
-summary lines, and an outlet with a qualified UTC timestamp. The scenes depict
-Spain's parliament and ballot, an attributed Hormuz mine claim, and Kyiv's
-ceasefire offer. The 101 / 140 ratio refers to the Air Force drone account.
+Three equal lead cards occupy Y 316–810. They have 14px inset padding,
+illustrated scenes, 74px figures, 56px headlines, concise summaries, named
+outlets and qualified times. The three stories cover Spain's election result,
+the attributed Hormuz tanker claim and Zelensky's ceasefire offer. The separate
+drone ratio is attributed to Ukraine's Air Force.
 
-Ten medium cards occupy Y 800–1305 in five columns and two 245px rows, with a
-15px row gap. Each has at least 12px padding, a 115px layered SVG illustration,
-black number chip, white metric chip, solid status, 23px two-line headline,
-one fact, and a source/time row. Scene labels identify data, not app controls.
+Ten secondary stories and the locator occupy Y 822–1556. The first nine reports
+fill three columns and three 166px rows. The tenth sits in the first column of
+the 200px final row; the map spans the other two columns. Portrait SVG scenes
+sit beside 34px headlines, facts, sources, times and status labels. The map
+shows the thirteen numbered lead/secondary pins, 33 additional dots and a
+thirteen-place key. All coordinates derive from `ledger.json`.
 
-The lower deck occupies Y 1320–1940. Under Also on Sunday, a 38:62 grid with a
-20px gutter divides the atlas and two brief columns. The atlas preserves the
-Natural Earth coastline projection and derives all coordinates from the ledger.
-Numbered pins 1–13 have white outlines and leader lines; dots 14–46 may share
-locations. The thirteen-item key sits to the right. Briefs flow in columns of
-17 and 16 single-line rows, with 21px copy, bold location prefixes, 13px outlet
-names and 12px full solid status labels. Numbering links reports and map markers.
-The coastline contrast filter changes colors while preserving map geometry.
+The lower deck occupies Y 1558–1950. After “Also on Sunday,” 33 one-line briefs
+flow in three columns of eleven. Each line retains its report number, location-
+led copy, outlet and full epistemic label. The DATE CHECK footer occupies
+Y 1955–2048 and distinguishes excluded Saturday and Monday events from Sunday's
+count. The Shenzhou landing is Sunday 21:21 UTC / Monday 05:21 in China; the
+later Beijing arrival is excluded.
 
-The red DATE CHECK footer occupies Y 1955–2048. Saturday and Monday exclusions
-stay separate from Sunday's tally. The Shenzhou landing is Sunday 21:21 UTC
-and Monday 05:21 in China; the later Beijing arrival is excluded. The footer
-includes the four-status legend and the represented counts from the ledger.
+Status colors retain their editorial meanings: OFFICIAL green, CONFIRMED blue,
+REPORTED maroon and CLAIM brown, each with white text. Cards have at least 12px
+padding. There are no controls, transitions, shadows or animations. At 300px,
+the date, lead scenes and major figures remain the scan hierarchy; the full
+brief text is intended for the full-size export.
 
-Status colors retain the user's exact meanings: OFFICIAL green, CONFIRMED
-blue, REPORTED maroon and CLAIM brown, all with white text. They are static
-editorial labels. There are no buttons, transitions, shadows or animations.
-
-Project source and scenes are edited in this repository. Competitive images
-remain external references. Renderer provenance is recorded in PROVENANCE.md;
-executed checks, comparison scores and remaining limits are in VALIDATION.md.
+The source composition and scenes are authored here. Competitive screenshots
+are comparison references only. Artifact provenance is recorded in
+`PROVENANCE.md`; executed checks and reviewer limitations are in
+`VALIDATION.md`.

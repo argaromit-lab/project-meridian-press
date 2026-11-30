@@ -31,16 +31,19 @@ composition is 2048 by 2048 pixels, reduced with Lanczos3.
 Use a verified, deduplicated 46-report ledger. Include source outlets, explicit
 epistemic statuses, a UTC chronology, a locator map, and adjacent-day exclusions.
 Do not invent exact event times where a source gives only a date. Distinguish a
-new Sunday update from the earlier event it updates.
+new Sunday update from the earlier event it updates. The published image is a
+single fixed 2048-square editorial composition, reduced to a 1024-square PNG.
 
 ## Brand Commitments
 
 The user pins a warm-newsprint broadsheet with a dominant Sunday date, maroon
-italic month, three equal atmospheric lead illustrations, two five-column
-illustrated rows, and a balanced lower deck. Its left 38% contains the precise
-world map with a legend at right; the right 62% contains 33 briefs in two columns.
-End with a red DATE CHECK footer. Use bundled Playfair Display, Oswald and Inter.
-The edition represents 12 regions and 34 reporting fields, counted from the ledger.
+italic month, three equal atmospheric lead illustrations, and ten illustrated
+secondary reports in a three-column grid. The thirteenth report shares its final
+row with the locator map. Follow with 33 attributed briefs in three columns and
+a red DATE CHECK footer. This user-approved reflow gives lead and secondary
+headlines more room after thumbnail comparison. Use bundled Playfair Display,
+Oswald and Inter. The edition represents 12 regions and 34 reporting fields,
+counted from the ledger.
 
 ## Evidence on Hand
 
