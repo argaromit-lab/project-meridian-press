@@ -1,0 +1,7 @@
+.env
+.env.*
+.makefun-kit/
+__pycache__/
+*.pyc
+out/
+entry.2048.png

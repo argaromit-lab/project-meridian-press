@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=2048, initial-scale=1">
+<title>Sunday 29 November 2026 | The world in one day</title>
+<style>
+@font-face{font-family:Playfair;src:url('fonts/PlayfairDisplay-Bold.ttf') format('truetype');font-weight:700;font-display:block}
+@font-face{font-family:PlayfairItalic;src:url('fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-style:italic;font-display:block}
+@font-face{font-family:Oswald;src:url('fonts/Oswald-Bold.ttf') format('truetype');font-weight:700;font-display:block}
+@font-face{font-family:Inter;src:url('fonts/Inter-Regular.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:Fraunces;src:url('fonts/Fraunces-Black.ttf') format('truetype');font-weight:900;font-display:block}
+:root{--paper:#F7F3EB;--ink:#161616;--rule:#C8C0B0;--maroon:#8E2424;--blue:#1D4ED8;--red:#B91C1C;--green:#047857;--gold:#D97706}
+*{box-sizing:border-box}html,body{margin:0;width:2048px;height:2048px;background:var(--paper);color:var(--ink)}
+body{font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#DCEEFF;color:#161616}
+main{width:2048px;height:2048px;padding:28px 32px 30px;display:flex;flex-direction:column;gap:16px}
+header{height:294px;flex:none;border-top:5px solid var(--ink)}
+h1{--slop-allow:multicolor-heading mixed-style-headline;font-family:Playfair,Georgia,serif;font-weight:700;font-size:76px;line-height:1.4;letter-spacing:-.025em;white-space:nowrap;margin:5px 0 5px}
+h1 .month{color:var(--maroon);font-family:PlayfairItalic,Georgia,serif;font-weight:400;font-style:italic}
+.dek{font-size:22px;line-height:1.35;margin:0 0 9px;white-space:nowrap}
+.facts{height:72px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:repeat(6,1fr)}
+.factbox{padding:5px 16px 7px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--rule)}.factbox:last-child{border-right:0}
+.factbox strong{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:31px;line-height:1.16;color:var(--maroon)}
+.factbox span{font-size:16px;line-height:1.35;margin-top:3px;white-space:nowrap}
+.region-strip{height:24px;display:flex;align-items:center;gap:18px;font-size:15px;line-height:1.3;white-space:nowrap}
+.region-strip b{font-weight:700;color:var(--maroon)}
+.rail{height:39px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 15px;font-size:17px;line-height:1.35}
+.rail strong{font-family:Oswald,Arial,sans-serif;font-size:20px;letter-spacing:.04em}.rail b{color:#FFE4A3;font-weight:700}
+.leads{height:494px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;flex:none}
+.story{--slop-allow:redundant-border;position:relative;border:1px solid var(--rule);padding:13px;background:var(--paper);min-width:0;min-height:0}
+.lead{display:flex;flex-direction:column}
+.meta{height:25px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none}
+.place{font-size:17px;line-height:1.3;font-weight:700;white-space:nowrap}
+.number{font-family:Oswald,Arial,sans-serif;font-size:22px;display:inline-block;min-width:29px;color:var(--maroon);vertical-align:baseline}
+.badge{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700}
+.OFFICIAL{background:#145A32}.CONFIRMED{background:#1B4F72}.REPORTED{background:#8E2424}.CLAIM{background:#6E3B1E}
+.art{display:block;width:100%;height:218px;margin-top:8px;border:1px solid #C8C0B0;flex:none}
+.lead h2{font-family:Playfair,Georgia,serif;font-size:32px;line-height:1.4;letter-spacing:-.015em;margin:11px 0 7px;font-weight:700;min-height:90px}
+.lead p{font-size:20px;line-height:1.42;margin:0;white-space:nowrap}
+.lead .why-label{font-family:Inter,Arial,sans-serif;font-size:13px;line-height:1.4;color:var(--maroon);font-weight:700;margin-top:7px;margin-bottom:1px}
+.source{font-size:14px;line-height:1.3;margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:5px;white-space:nowrap}
+.source b{font-weight:700}.source time{color:#4F493E}
+.mapcard{display:flex;flex-direction:column;padding:15px 13px 12px}
+.mapcard h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px}
+.mapintro{font-size:16px;line-height:1.4;margin:0 0 8px}
+.world{display:block;width:100%;height:219px;background:#DCEEFF;flex:none}
+.map-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 6px;padding:8px 0 0;font-size:13px;line-height:1.4}
+.map-key span{white-space:nowrap}.map-key b{color:var(--maroon);font-family:Oswald,Arial,sans-serif;font-size:15px;margin-right:5px}
+.mapnote{font-size:13px;line-height:1.4;margin:auto 0 0;padding-top:7px}
+.medium{height:518px;flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,251px);gap:16px}
+.medium .story{padding:12px;display:flex;flex-direction:column}
+.medium .meta{height:23px;position:absolute;top:17px;left:17px;right:17px}.medium .place{font-size:14px;background:#F7F3EB;padding:1px 5px}.medium .number{font-size:20px;min-width:25px}
+.medium .badge{font-size:12px;padding:3px 5px;line-height:1.3}
+.medium .art{height:115px;margin-top:0}
+.medium h2{font-family:Playfair,Georgia,serif;font-size:23px;line-height:1.4;font-weight:700;letter-spacing:-.01em;margin:5px 0 2px;min-height:65px}
+.medium .keyfact{font-size:15px;line-height:1.35;margin:0;white-space:nowrap}
+.medium .source{font-size:12px;line-height:1.3;padding-top:3px}
+.lower{height:450px;flex:none;border-top:3px solid var(--ink)}
+.lower-heading{height:36px;display:flex;justify-content:space-between;align-items:center;font-size:17px;line-height:1.3}
+.lower-heading h2{font-family:Oswald,Arial,sans-serif;font-size:24px;line-height:1.25;letter-spacing:.01em;margin:0;font-weight:700}
+.brief-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:410px;gap:18px}
+.brief-column{min-width:0;border-right:1px solid var(--rule);padding-right:15px}.brief-column:last-child{border-right:0;padding-right:0}
+.brief{height:41px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #DED7C9;white-space:nowrap;min-width:0}
+.brief .id{font-family:Oswald,Arial,sans-serif;color:var(--maroon);font-size:20px;line-height:1.35;min-width:25px}
+.brief .copy{font-family:Inter,Arial,sans-serif;font-size:20px;line-height:1.35;white-space:nowrap;letter-spacing:-.015em}
+.brief .outlet{font-size:14px;line-height:1.35;white-space:nowrap;color:#4F493E;margin-left:1px}
+.brief .mini{font-size:11px;line-height:1.35;min-width:17px;text-align:center;padding:2px 3px;color:#fff;margin-left:auto;flex:none}
+footer{height:166px;flex:none;border:2px solid var(--maroon);display:grid;grid-template-columns:151px 1fr}
+.date-label{background:var(--maroon);color:#fff;font-family:Oswald,Arial,sans-serif;font-size:28px;line-height:1.6;display:flex;flex-direction:column;justify-content:center;padding:12px 16px}
+.date-label small{font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.4;margin-top:7px}
+.footcontent{padding:12px 15px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.excluded{font-size:19px;line-height:1.45;margin:0;white-space:nowrap}.excluded b{color:var(--maroon)}
+.legend{display:flex;align-items:center;gap:13px;font-size:15px;line-height:1.4;white-space:nowrap}
+.legend .badge{font-size:11px;margin-right:3px;padding:3px 5px}.tally{font-size:16px;line-height:1.4;margin:0;white-space:nowrap}
+svg text{font-family:Inter,Arial,sans-serif;fill:#161616}svg .display{font-family:Oswald,Arial,sans-serif;font-weight:700;letter-spacing:-.02em}svg .small{font-size:12px;font-weight:700}
+</style>
+<script src="edition.js"></script>
+<style id="gesso-text-wrap">h1,h2,h3{text-wrap:balance}p,li,figcaption,blockquote{text-wrap:pretty}</style>
+<style id="gesso-font-smoothing">html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}</style>
+</head>
+<body>
+<main id="page">
+<header>
+  <h1 data-slop-allow="multicolor-heading mixed-style-headline">Sunday 29 <span class="month">November</span> 2026</h1>
+  <p class="dek">Spain turns right. Congo’s health emergency deepens. Myanmar’s civilian toll rises. A Sunday told with sources.</p>
+  <div class="facts">
+    <div class="factbox"><strong>134 + 52</strong><span>Spain: PP + Vox seats · Reuters</span></div>
+    <div class="factbox"><strong>6,025</strong><span>DR Congo: Ebola deaths · Reuters</span></div>
+    <div class="factbox"><strong>70+</strong><span>Myanmar toll · opposition via AP</span></div>
+    <div class="factbox"><strong>54.3% YES</strong><span>Swiss arms exports vote · SWI</span></div>
+    <div class="factbox"><strong>245 RESCUED</strong><span>Off Crete on Sunday · Reuters</span></div>
+    <div class="factbox"><strong>4 IN A ROW</strong><span>Italy’s Davis Cup titles · TNB</span></div>
+  </div>
+  <div class="region-strip"><b>43 STORIES</b><span>11 regions</span><span>20 fields</span><span>Europe</span><span>Middle East</span><span>North / Central / East / Southern Africa</span><span>South / East / Southeast Asia</span><span>Oceania</span><span>North America</span></div>
+  <div class="rail"><strong>SUNDAY IN UTC</strong><span><b>06:25</b> NZ coalition talks reported</span><span><b>11:55</b> Ebola tally reported</span><span><b>15:42</b> Crew undock</span><span><b>22:16</b> Davis Cup result reported</span><span><b>23:54</b> Spain result update</span></div>
+</header>
+<section class="leads" id="leads" aria-label="The three lead reports and locator map"></section>
+<section class="medium" id="medium" aria-label="Ten further illustrated reports"></section>
+<section class="lower">
+  <div class="lower-heading"><h2>Also on Sunday</h2><span>30 further reports · every line names its source · O official / C confirmed / R reported / K claim</span></div>
+  <div class="brief-columns" id="briefs"></div>
+</section>
+<footer>
+  <div class="date-label">DATE<br>CHECK<small>Kept out of<br>Sunday’s tally</small></div>
+  <div class="footcontent">
+    <p class="excluded"><b>28 NOV</b> Kunar school blast · Russia’s 1,246-drone claim · Peru/Ecuador flood report · Yale aging-study coverage.</p>
+    <p class="excluded"><b>30 NOV</b> Rodrigo Duterte’s ICC trial opening · Shenzhou-23 landing in China (local date). Sunday undocking is #12.</p>
+    <div class="legend"><span><i class="badge OFFICIAL">OFFICIAL</i>attributable institution</span><span><i class="badge CONFIRMED">CONFIRMED</i>reported result</span><span><i class="badge REPORTED">REPORTED</i>outlet’s account</span><span><i class="badge CLAIM">CLAIM</i>speaker’s unverified assertion</span><span>Illustrations are drawings.</span></div>
+    <p class="tally" id="tally"></p>
+  </div>
+</footer>
+</main>
+<script>
+'use strict';
+const E=window.EDITION, esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lines=s=>esc(s).replace(/\n/g,'<br>');
+const mini={OFFICIAL:'O',CONFIRMED:'C',REPORTED:'R',CLAIM:'K'};
+function svg(body,label,w=460,h=218){return `<svg class="art" role="img" aria-label="${esc(label)}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><g stroke-linecap="round" stroke-linejoin="round">${body}</g></svg>`;}
+function person(x,y,color,scale=1){return `<g transform="translate(${x} ${y}) scale(${scale})" stroke="#161616" stroke-width="1.8"><path d="M-10 12Q0 2 10 12L15 44H-14Z" fill="${color}"/><path d="M-7 44L-12 65M7 44L14 65" fill="none" stroke-width="7"/><path d="M-10 16L-22 32M10 16L23 26" fill="none" stroke-width="6"/><circle cy="-1" r="10" fill="#C68960"/><path d="M-9 -5Q0 -16 10 -4L8 -10Q-1 -20 -10 -9Z" fill="#2B2926"/></g>`;}
+function scene(name,metric){
+let a='';
+if(name==='ballot'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V218H0Z"/><circle cx="411" cy="40" r="28" fill="#FFE4A3"/><path d="M0 112L17 102H383L402 112V182H0Z" fill="#E5C68C" stroke="#161616" stroke-width="2"/><path d="M22 94L190 46L366 94Z" fill="#D97706" stroke="#161616" stroke-width="2"/><path d="M49 94H338V102H49Z" fill="#F8E8C3" stroke="#161616" stroke-width="2"/>`;
+  for(let i=0;i<10;i++)a+=`<path d="M${40+i*31} 104h13v70h-13Z" fill="#FFF3D6" stroke="#A17D40" stroke-width="1.5"/><path d="M${44+i*31} 106v66" stroke="#C8AC75" stroke-width="3"/>`;
+  a+=`<path d="M0 183L460 161V218H0Z" fill="#7E9DAD"/><path d="M265 109L374 99L410 121L310 136Z" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/><path d="M265 109V181L310 200V136Z" fill="#9DB5C7" stroke="#161616" stroke-width="2.4"/><path d="M310 136L410 121V183L310 200Z" fill="#1D4ED8" stroke="#161616" stroke-width="2.4"/><path d="M306 116L370 109" stroke="#161616" stroke-width="4"/><path d="M321 65L357 69L353 117L316 114Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M327 93L335 101L347 83" stroke="#047857" stroke-width="5" fill="none"/><path d="M371 44L432 75L407 109L357 82L348 82L335 74L347 61L364 67Z" fill="#C68960" stroke="#161616" stroke-width="2"/><path d="M412 26L460 46V100L410 78L424 58Z" fill="#8E2424" stroke="#161616" stroke-width="2"/><path d="M20 198h134v8H20Z" fill="#1D4ED8"/><path d="M154 198h52v8h-52Z" fill="#047857"/>`;
+}else if(name==='health'){
+  a=`<path fill="#E6F4EA" d="M0 0H460V218H0Z"/><circle cx="365" cy="43" r="31" fill="#FFE4A3"/><path d="M0 90L45 52L80 83L126 37L166 82L210 49L240 89L302 46L342 85L397 51L460 93V218H0Z" fill="#88BFA8"/><path d="M14 110L214 85L246 103V190H14Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M0 110L112 66L251 100L243 116L112 85L9 122Z" fill="#047857" stroke="#161616" stroke-width="2"/><path d="M29 133H79V190H29Z" fill="#26716D" stroke="#161616" stroke-width="2"/><path d="M95 123H154V166H95Z" fill="#A8CDE6" stroke="#161616" stroke-width="2"/><path d="M176 121h38v38h-38Z" fill="#FFFFFF"/><path d="M191 125v30M180 140h30" stroke="#B91C1C" stroke-width="8"/><path d="M0 195Q170 157 460 192V218H0Z" fill="#B9CCA5"/>`;
+  a+=`<g transform="translate(284 53)" stroke="#161616" stroke-width="2"><path d="M-24 47Q-28 14-5 6Q20-8 36 22L39 50L47 120H-25Z" fill="#FFFFFF"/><path d="M-19 44Q-33 71-36 96L-24 100L-7 61M34 47L52 86L71 82L76 94L47 104L22 66" fill="#E9EFF5"/><ellipse cx="7" cy="31" rx="21" ry="25" fill="#FAFCF7"/><path d="M-9 19Q5 12 25 24L22 45L-9 45Z" fill="#9DCBDD"/><path d="M-8 34L23 34" stroke="#4D7791"/><path d="M-10 120L-14 151M25 120L31 151" stroke="#FFFFFF" stroke-width="18"/><path d="M-26 153H-3M19 153H41" stroke="#1F393F" stroke-width="8"/></g><g transform="translate(379 114)" stroke="#161616" stroke-width="2"><path d="M0 4H30V46Q15 57 0 46Z" fill="#FFFFFF"/><path d="M3 19H27V41H3Z" fill="#F3B842"/><path d="M-2 0H32V9H-2Z" fill="#1D4ED8"/><path d="M11 24h7v12h-7Z" fill="#B91C1C"/></g>`;
+}else if(name==='school'){
+  a=`<path fill="#FFF3D6" d="M0 0H460V218H0Z"/><circle cx="75" cy="39" r="28" fill="#F8C95D"/><path d="M0 101L58 54L99 91L147 59L204 105L252 71L320 108L391 76L460 112V218H0Z" fill="#8FAFA7"/><path d="M35 115L199 93L258 131L228 193H27Z" fill="#F5D0AE" stroke="#161616" stroke-width="2.2"/><path d="M20 116L123 67L222 111L205 129L120 89L29 130Z" fill="#B91C1C" stroke="#161616" stroke-width="2.2"/><path d="M67 127H104V165H67ZM135 124H164V174H135Z" fill="#274552" stroke="#161616" stroke-width="2"/><path d="M190 117L170 142L189 152L177 188" stroke="#70493B" stroke-width="4" fill="none"/><path d="M229 197L254 166L285 199L319 174L354 204Z" fill="#A48266" stroke="#161616" stroke-width="2"/><path d="M285 106Q264 82 281 63Q267 42 295 31Q288 12 316 8Q346 6 350 26Q378 29 366 55Q389 76 363 97L350 128Z" fill="#CEB89B"/><path d="M297 177L312 133L328 160L343 139L359 181Z" fill="#D97706"/><path d="M28 200Q200 181 460 197V218H0Z" fill="#CBBDA7"/><path d="M320 38L340 27L377 29L400 36L368 40L352 52L344 51L346 40Z" fill="#40545D"/>`;
+  a+=person(394,125,'#1D4ED8',.85)+person(434,149,'#B91C1C',.58);
+}else if(name==='nuclear'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><circle cx="398" cy="31" r="23" fill="#FFE4A3"/><path d="M0 92L80 45L135 73L193 47L280 86L348 57L460 85V150H0Z" fill="#87B7AD"/><path d="M0 129H460V150H0Z" fill="#1D4ED8"/><path d="M110 121Q137 75 126 36H183Q170 76 196 121Z" fill="#F2F0DF" stroke="#161616" stroke-width="2"/><path d="M229 121Q253 75 243 36H300Q287 77 314 121Z" fill="#D4DACC" stroke="#161616" stroke-width="2"/><path d="M119 36Q154 23 190 36M237 36Q272 24 307 36" fill="#FAFBF8" stroke="#161616" stroke-width="2"/><path d="M134 14Q162 2 184 16M248 12Q282-5 310 15" fill="none" stroke="#FFFFFF" stroke-width="11"/><path d="M30 88H85V123H30Z" fill="#F8E8C3" stroke="#161616" stroke-width="2"/><path d="M39 97L48 107L70 87" fill="none" stroke="#047857" stroke-width="7"/>`;
+}else if(name==='oil'){
+  a=`<path fill="#FFF3D6" d="M0 0H460V150H0Z"/><circle cx="348" cy="39" r="31" fill="#FFD17E"/><path d="M0 102Q105 48 229 104Q345 73 460 101V150H0Z" fill="#E5B565"/><path d="M42 126H221M81 126L119 48L151 126M118 49V28M81 58L190 32L202 53L94 78Z" stroke="#161616" stroke-width="8" fill="none"/><path d="M194 49L226 117M211 120H244" stroke="#161616" stroke-width="5"/><path d="M279 89Q279 69 310 69H390Q420 69 420 89V126H279Z" fill="#E8EEF1" stroke="#161616" stroke-width="2"/><path d="M300 72V126M330 72V126M360 72V126M390 72V126" stroke="#A6B8C6" stroke-width="3"/><path d="M0 133H460V150H0Z" fill="#9C7951"/>`;
+}else if(name==='city'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M10 54H80V142H10ZM91 20H159V142H91ZM179 71H244V142H179ZM266 35H328V142H266ZM350 63H448V142H350Z" fill="#7F9EAE" stroke="#161616" stroke-width="2"/><path d="M19 64H68M104 35H145M104 55H145M104 75H145M191 86H231M278 49H314M278 69H314M363 80H431" stroke="#DCEEFF" stroke-width="6"/><path d="M132 5L110 35L130 64L113 93L145 125" stroke="#343E43" stroke-width="6" fill="none"/><path d="M221 120L236 82L254 113L268 90L292 141H208Z" fill="#D97706"/><path d="M224 145L243 113L258 145Z" fill="#FFF3D6"/><path d="M0 143H460" stroke="#161616" stroke-width="5"/><path d="M329 18L341 26L360 27L346 33L339 46L334 31L317 28Z" fill="#3D4C54"/>`;
+}else if(name==='swiss'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M0 113L78 22L120 75L172 12L235 99L286 44L343 98L403 38L460 119V150H0Z" fill="#9FB8BA"/><path d="M44 65L78 22L106 59L88 53L76 61L65 54ZM145 49L172 12L203 58L182 45L171 51L158 39Z" fill="#FFFFFF"/><path d="M52 90H210V137H52Z" fill="#E0CAA1" stroke="#161616" stroke-width="2"/><path d="M43 90L130 53L218 90Z" fill="#9A6045" stroke="#161616" stroke-width="2"/><path d="M133 59V35" stroke="#161616" stroke-width="3"/><path d="M133 34H179V64H133Z" fill="#B91C1C"/><path d="M156 39V59M146 49H167" stroke="#FFFFFF" stroke-width="7"/><path d="M274 72H395V128H274Z" fill="#1D4ED8" stroke="#161616" stroke-width="2"/><path d="M287 72L378 61L399 72L300 84Z" fill="#F8F7EC" stroke="#161616" stroke-width="2"/><path d="M313 64L345 25L370 46L341 79Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M332 50L338 57L353 42" stroke="#047857" stroke-width="5" fill="none"/>`;
+}else if(name==='boat'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M0 71L83 33L136 63L191 36L260 76H460V150H0Z" fill="#9AB8AE"/><path d="M0 87H460V150H0Z" fill="#287BA3"/><path d="M0 116Q60 99 120 116T240 116T360 116T480 116M0 139Q60 122 120 139T240 139T360 139T480 139" fill="none" stroke="#9ACDE0" stroke-width="3"/><path d="M194 93H426L393 128H229Z" fill="#FFFFFF" stroke="#161616" stroke-width="2"/><path d="M273 55H368V94H273Z" fill="#1D4ED8" stroke="#161616" stroke-width="2"/><path d="M290 63H337V82H290Z" fill="#DCEEFF"/><path d="M357 35V59M342 35H372" stroke="#161616" stroke-width="3"/><path d="M18 112L55 98H153L167 115L144 131H39Z" fill="#D97706" stroke="#161616" stroke-width="2"/>`;
+  for(let i=0;i<6;i++)a+=`<circle cx="${51+i*17}" cy="101" r="6" fill="#855E46" stroke="#161616"/><path d="M${45+i*17} 108h12v10h-12Z" fill="#F8C95D" stroke="#161616"/>`;
+}else if(name==='defence'){
+  a=`<path fill="#E6F4EA" d="M0 0H460V150H0Z"/><path d="M0 110Q160 75 460 103V150H0Z" fill="#DAB879"/><path d="M270 112V60H291V112M308 112V35H330V112M354 112V63H378V112M417 112V54H438V112" fill="#B49B72"/><path d="M132 15V131M28 28V132" stroke="#161616" stroke-width="3"/><path d="M29 29H117V87H29Z" fill="#047857"/><path d="M29 29H48V87H29Z" fill="#FFFFFF"/><path d="M88 44A16 16 0 1 0 88 72A13 13 0 1 1 88 44" fill="#FFFFFF"/><path d="M133 16H224V75H133Z" fill="#145A32"/><path d="M151 39H208M158 53H201" stroke="#FFFFFF" stroke-width="5"/><path d="M153 62H206" stroke="#FFF3D6" stroke-width="2"/><path d="M78 128L158 99L205 128L155 141Z" fill="#E4C5A5" stroke="#161616" stroke-width="2"/><path d="M132 118L158 103L190 124M141 123L164 111L193 129" stroke="#6E4935" stroke-width="2" fill="none"/>`;
+}else if(name==='crowd'){
+  a=`<path fill="#FFF3D6" d="M0 0H460V150H0Z"/><path d="M0 74H78V135H0ZM92 48H170V135H92ZM196 65H255V135H196ZM279 36H356V135H279ZM371 74H460V135H371Z" fill="#BCAC8B"/><path d="M0 136H460" stroke="#161616" stroke-width="6"/><path d="M230 26V93M231 27H284V58H231Z" fill="#047857" stroke="#161616" stroke-width="2"/><circle cx="258" cy="42" r="9" fill="#B91C1C"/>`;
+  for(let i=0;i<8;i++)a+=person(30+i*56,88-i%2*7,i%2?'#B91C1C':'#1D4ED8',.6);
+}else if(name==='talks'){
+  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M279 103L298 39L323 83L348 55L375 105Z" fill="#91BBA9"/><path d="M20 101H438V139H20Z" fill="#D8C6A5" stroke="#161616" stroke-width="2"/><path d="M145 47H316V69H145Z" fill="#047857" stroke="#161616" stroke-width="2"/><path d="M231 26V48" stroke="#161616" stroke-width="3"/><path d="M231 27H286V56H231Z" fill="#1D4ED8"/><path d="M241 31L250 40M250 31L241 40M265 43l4-3 3 3-3 3Z" stroke="#FFF3D6" stroke-width="2"/>`;
+  a+=person(86,59,'#203847',.9)+person(365,59,'#8E2424',.9)+`<path d="M115 110H337L359 129H96Z" fill="#A77242" stroke="#161616" stroke-width="2"/><path d="M198 112H245L258 122H210Z" fill="#FFFFFF"/>`;
+}else if(name==='space'){
+  a=`<path fill="#173B64" d="M0 0H460V150H0Z"/><path d="M-20 147Q170 34 480 116V170H-20Z" fill="#1D4ED8"/><path d="M-20 147Q170 34 480 116" fill="none" stroke="#DCEEFF" stroke-width="7"/><path d="M30 136L71 106L115 103L127 116L163 99L195 109L222 94L254 109L308 96L359 113L384 109" stroke="#9CC8A6" stroke-width="12" fill="none"/><path d="M91 38L188 47L186 79L87 70ZM272 53L379 64L375 96L269 85Z" fill="#3F8EC5" stroke="#F4DFA7" stroke-width="2"/><path d="M119 41L116 73M149 44L146 76M307 57L303 88M340 60L337 92" stroke="#F4DFA7" stroke-width="1.5"/><path d="M186 46L213 34L269 50V89L211 91L185 79Z" fill="#E9E8D6" stroke="#161616" stroke-width="2"/><path d="M212 36V90M238 43V89" stroke="#9B9D97" stroke-width="2"/><path d="M333 27L352 10L378 15L390 35L377 46L350 41Z" fill="#FFFFFF" stroke="#161616" stroke-width="2"/><path d="M378 46L390 35L400 47L385 55Z" fill="#8E2424"/><path d="M280 28Q303 14 326 21" stroke="#FFE4A3" stroke-width="2" stroke-dasharray="5 5" fill="none"/>`;
+}else if(name==='tennis'){
+  a=`<path fill="#E6F4EA" d="M0 0H460V150H0Z"/><path d="M0 95H460V150H0Z" fill="#1D4ED8"/><path d="M80 149L151 69H337L408 149M118 110H373M178 70L149 149M306 70L337 149" stroke="#FFFFFF" stroke-width="3" fill="none"/><path d="M85 103H405" stroke="#161616" stroke-width="3"/><path d="M239 103V141" stroke="#DCEEFF" stroke-width="2"/><g transform="translate(33 11)" stroke="#161616" stroke-width="2"><path d="M7 11H58L54 48Q49 69 32 75Q15 69 10 48Z" fill="#D9A52A"/><path d="M9 20H-4Q-9 46 15 53M57 20H71Q75 46 51 53" fill="none" stroke-width="5"/><path d="M32 74V104M9 107H56" stroke="#D9A52A" stroke-width="8"/><path d="M15 13H25V48" stroke="#FFF3D6" stroke-width="5"/></g>`;
+  a+=person(278,62,'#1D4ED8',.7)+`<ellipse cx="323" cy="95" rx="10" ry="16" fill="none" stroke="#161616" stroke-width="3" transform="rotate(28 323 95)"/><path d="M316 110L309 121" stroke="#161616" stroke-width="4"/><circle cx="348" cy="70" r="4" fill="#FFD64D" stroke="#161616"/>`;
+}
+const baseH=['ballot','health','school'].includes(name)?218:150;
+if(metric)a+=`<path d="M0 154H460V218H0Z" fill="#FFF3D6"/><text class="display" x="15" y="208" font-size="58">${esc(metric)}</text>`;
+return svg(a,name,460,baseH);
+}
+function card(d,lead){return `<article class="story ${lead?'lead':''}" data-story="${d.id}"><div class="meta"><span class="place"><b class="number">${String(d.id).padStart(2,'0')}</b>${esc(d.place)}</span><span class="badge ${d.status}">${d.status}</span></div>${scene(d.scene,d.metric)}<h2>${lines(d.title)}</h2>${lead?`<p>${esc(d.fact)}</p><p class="why-label">WHY IT MATTERS</p><p>${esc(d.impact)}</p>`:`<p class="keyfact">${esc(d.fact)}</p>`}<div class="source"><b>${esc(d.source)}</b><time>${esc(d.time)}${lead||d.time.includes('event')?'':' UTC'}</time></div></article>`;}
+function map(){
+ const project=([lon,lat])=>[12+(lon+180)/360*436,12+(83-lat)/143*191];
+ let body='<rect x="0" y="0" width="460" height="223" fill="#DCEEFF"/>';
+ for(const lat of [-30,0,30,60]){let y=project([0,lat])[1];body+=`<path d="M12 ${y}H448" stroke="#B7CDD8" stroke-width=".7"/>`;}
+ for(const lon of [-120,-60,0,60,120]){let x=project([lon,0])[0];body+=`<path d="M${x} 12V203" stroke="#B7CDD8" stroke-width=".7"/>`;}
+ body+='<image href="world-coastline.svg" x="0" y="0" width="460" height="223"/>';
+ E.locations.slice(13).forEach((ll,i)=>{const [x,y]=project(ll);body+=`<circle data-dot="${i+14}" cx="${x}" cy="${y}" r="2.8" fill="#8E2424" stroke="#FFFFFF" stroke-width=".65"/>`;});
+ const offsets=[[-34,-17],[-13,25],[0,27],[25,-2],[2,21],[17,-25],[-13,-33],[25,15],[-18,-17],[-9,5],[-11,-9],[7,-24],[7,28]];
+ E.locations.slice(0,13).forEach((ll,i)=>{let [x,y]=project(ll),[dx,dy]=offsets[i],cx=x+dx,cy=y+dy;body+=`<path d="M${x} ${y}L${cx} ${cy}" stroke="#8E2424" stroke-width="1.1"/><circle cx="${x}" cy="${y}" r="2.2" fill="#8E2424"/><circle data-pin="${i+1}" cx="${cx}" cy="${cy}" r="10.5" fill="#8E2424" stroke="#FFFFFF" stroke-width="1.4"/><text x="${cx}" y="${cy+4.3}" text-anchor="middle" style="fill:#fff;font-family:Inter;font-size:12px;font-weight:700">${i+1}</text>`;});
+ return `<aside class="story mapcard"><h2>Where it happened</h2><p class="mapintro">Pictures 1–13 · Dots 14–43</p><svg class="world" viewBox="0 0 460 223" role="img" aria-label="World locator with thirteen numbered pins and thirty report dots" xmlns="http://www.w3.org/2000/svg">${body}</svg><div class="map-key">${['Spain','DR Congo','Myanmar','Taiwan','OPEC+','Ukraine','Swiss vote','Crete','Pakistan','Bangladesh','New Zealand','China orbit','Italy'].map((s,i)=>`<span><b>${i+1}</b>${s}</span>`).join('')}</div><p class="mapnote">Locations include reporting and research origins.<br>#12 marks China; the spacecraft is in orbit.</p></aside>`;
+}
+document.getElementById('leads').innerHTML=E.leads.map(d=>card(d,true)).join('')+map();
+document.getElementById('medium').innerHTML=E.cards.map(d=>card(d,false)).join('');
+document.getElementById('briefs').innerHTML=[0,1,2].map(c=>`<div class="brief-column">${E.briefs.slice(c*10,c*10+10).map(([id,copy,outlet,status])=>`<div class="brief" data-story="${id}"><b class="id">${id}</b><span class="copy">${esc(copy)}</span><span class="outlet">· ${esc(outlet)}</span><b class="mini ${status}" aria-label="${status}">${mini[status]}</b></div>`).join('')}</div>`).join('');
+const counts={OFFICIAL:0,CONFIRMED:0,REPORTED:0,CLAIM:0};[...E.leads,...E.cards,...E.briefs.map(b=>({status:b[3]}))].forEach(d=>counts[d.status]++);
+document.getElementById('tally').textContent=`43 reports · 11 regions · 20 fields · ${counts.OFFICIAL} official / ${counts.CONFIRMED} confirmed / ${counts.REPORTED} reported / ${counts.CLAIM} claims. Dates distinguish new Sunday reports from earlier events; full evidence in the ledger.`;
+window.READY=true;
+</script>
+</body>
+</html>
