@@ -7,16 +7,16 @@ final, France 40–34 South Africa.
 
 ## Executed checks
 
-- `entry.png`: 1024 × 1024, 235,141 bytes, below 350,000 bytes.
+- `entry.png`: 1024 × 1024, 250,167 bytes, below 350,000 bytes.
 - Two independent renders through the shared helper produce identical SHA-256:
-  `a52e250f4816c95fb3f387c283f938c172a337930e50aa0032694ba58187747e`.
+  `d1fa6b1cb74ffc23f20953e85113860530c4eb966086e5179e63c0de2e77a3eb`.
 - Two isolated Linux executions with one CPU, no network and read-only project
   mounts both exit 0 and emit the identical PNG; all PNG chunk checksums pass.
 - All four bundled faces pass `document.fonts.check()`.
 - DOM ranges and SVG bounds: zero clipped text and zero overlapping text;
   minimum story padding 12px; no console, page or network errors.
-- Computed type: lead 44px, summary 23px, secondary headline 31px, fact 20px,
-  bold brief copy 23px. Source-row auto margins are 4.19px in leads and 0.42px
+- Computed type: lead 48px, summary 25px, secondary headline 33px, fact 22px,
+  brief copy 26px at weight 600. Source-row auto margins are 0.39px in leads and 0.64px
   in secondary cards; only the 12px required card padding remains below them.
 - IDs 1–35 each appear once. Eleven pins and 24 dots match ledger coordinates;
   both brief columns contain twelve rows. Map and briefs end at Y 1950.
@@ -30,5 +30,5 @@ hierarchy and full-size geometry are different measures; the audit does not
 claim every source or brief is comfortably legible at 300px.
 
 The raw audit, shared-render logs and repeat PNG remain in `.makefun-kit/` as
-`urgent-audit.json`, `urgent-render.log`, `urgent-repeat.log` and
-`urgent-repeat.png`. Submission status must be read from the server receipt.
+`urgent-audit.json`, `final-render.log`, `final-repeat.log` and
+`final-repeat.png`. Submission status must be read from the server receipt.

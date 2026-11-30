@@ -38,10 +38,11 @@ single fixed 2048-square editorial composition, reduced to a 1024-square PNG.
 
 The user pins a warm-newsprint broadsheet with a dominant Sunday date, maroon
 italic month, three equal leads, and eight illustrated secondary reports in two
-rows of four. Lead headlines are 44px, three-line summaries 23px, secondary
-headlines 31px and secondary facts 20px. The lower deck puts 24 bold 23px briefs
+rows of four. Lead headlines are 48px, three-line summaries 25px, secondary
+headlines 33px and secondary facts 22px. The lower deck puts 24 semibold 26px briefs
 in two columns within the left 64%, with a full-height locator in the right
-36%. End with a red DATE CHECK footer. The Ebola report is removed; a sourced
+36%. Brief statuses use a colored dot before the number, with the named outlet
+inline after the fact. End with a red DATE CHECK footer. The Ebola report is removed; a sourced
 AP rugby final replaces it. Use bundled Playfair Display, Oswald and Inter.
 The edition represents 11 regions and 29 fields, counted from the ledger.
 

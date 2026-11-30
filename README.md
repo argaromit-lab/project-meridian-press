@@ -9,10 +9,10 @@ distinguishes reported facts, official statements and disputed claims, with a
 locator map and an explicit check against adjacent-day stories.
 
 The edition contains 35 reports across 11 regions and 29 reporting fields.
-Three illustrated leads use 44px headlines and three-line 23px summaries.
-Eight secondary reports fill two rows of four cards. Below, 24 bold 23px briefs
+Three illustrated leads use 48px headlines and three-line 25px summaries.
+Eight secondary reports fill two rows of four cards. Below, 24 semibold 26px briefs
 occupy two columns in the left 64%, beside a full-height locator in the right
-36%. The rugby final replaces the removed Ebola item. See `VALIDATION.md` for
+36%, with inline outlets and status dots. The rugby final replaces the removed Ebola item. See `VALIDATION.md` for
 executed deterministic checks.
 
 ## Run it
