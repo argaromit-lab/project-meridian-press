@@ -1,9 +1,10 @@
 # Artifact provenance
 
-The current composition, CSS, display copy and thirteen story-specific vector
+The current composition, CSS, display copy and eleven active story-specific vector
 scenes were authored through native file edits inside this original repository.
 No source file, reference image or artwork was copied into it from another
-folder. The ten secondary-report illustrations are purpose-drawn portrait SVGs.
+folder. Eight secondary reports use the authored landscape SVG scenes, including
+a new rugby drawing based on the sourced result rather than an imported image.
 `entry.png` is rendered from `index.html` and `edition.js`, rather than generated
 by a separate image model or assembled from competitors' pixels.
 

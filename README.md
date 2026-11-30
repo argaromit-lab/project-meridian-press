@@ -8,11 +8,12 @@ A dated, attributed visual digest of Sunday 29 November 2026. The broadsheet
 distinguishes reported facts, official statements and disputed claims, with a
 locator map and an explicit check against adjacent-day stories.
 
-The edition contains 46 reports across 12 regions and 34 reporting fields.
-Three illustrated leads carry the main hierarchy; ten secondary reports use
-larger type and story-specific art. The locator shares a row with the last
-secondary story, followed by 33 sourced briefs in three columns. See
-`VALIDATION.md` for deterministic checks and the local critic results.
+The edition contains 35 reports across 11 regions and 29 reporting fields.
+Three illustrated leads use 44px headlines and three-line 23px summaries.
+Eight secondary reports fill two rows of four cards. Below, 24 bold 23px briefs
+occupy two columns in the left 64%, beside a full-height locator in the right
+36%. The rugby final replaces the removed Ebola item. See `VALIDATION.md` for
+executed deterministic checks.
 
 ## Run it
 

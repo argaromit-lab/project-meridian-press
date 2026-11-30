@@ -28,7 +28,7 @@ composition is 2048 by 2048 pixels, reduced with Lanczos3.
 
 ## Capabilities and Constraints
 
-Use a verified, deduplicated 46-report ledger. Include source outlets, explicit
+Use a verified, deduplicated 35-report ledger. Include source outlets, explicit
 epistemic statuses, a UTC chronology, a locator map, and adjacent-day exclusions.
 Do not invent exact event times where a source gives only a date. Distinguish a
 new Sunday update from the earlier event it updates. The published image is a
@@ -37,13 +37,13 @@ single fixed 2048-square editorial composition, reduced to a 1024-square PNG.
 ## Brand Commitments
 
 The user pins a warm-newsprint broadsheet with a dominant Sunday date, maroon
-italic month, three equal atmospheric lead illustrations, and ten illustrated
-secondary reports in a three-column grid. The thirteenth report shares its final
-row with the locator map. Follow with 33 attributed briefs in three columns and
-a red DATE CHECK footer. This user-approved reflow gives lead and secondary
-headlines more room after thumbnail comparison. Use bundled Playfair Display,
-Oswald and Inter. The edition represents 12 regions and 34 reporting fields,
-counted from the ledger.
+italic month, three equal leads, and eight illustrated secondary reports in two
+rows of four. Lead headlines are 44px, three-line summaries 23px, secondary
+headlines 31px and secondary facts 20px. The lower deck puts 24 bold 23px briefs
+in two columns within the left 64%, with a full-height locator in the right
+36%. End with a red DATE CHECK footer. The Ebola report is removed; a sourced
+AP rugby final replaces it. Use bundled Playfair Display, Oswald and Inter.
+The edition represents 11 regions and 29 fields, counted from the ledger.
 
 ## Evidence on Hand
 
