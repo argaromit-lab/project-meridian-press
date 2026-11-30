@@ -1,155 +1,40 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T03:09:50Z",
+  "generatedAt": "2026-11-30T11:45:00Z",
   "title": "Design System: Sunday broadsheet",
   "extensions": {
     "colorMeta": {
-      "paper": {"role": "neutral", "displayName": "Warm Newsprint", "tonalRamp": ["oklch(15% 0.0114 84.58)", "oklch(26% 0.0114 84.58)", "oklch(38% 0.0114 84.58)", "oklch(49% 0.0114 84.58)", "oklch(61% 0.0114 84.58)", "oklch(72% 0.0114 84.58)", "oklch(84% 0.0114 84.58)", "oklch(95% 0.0114 84.58)"]},
-      "ink": {"role": "neutral", "displayName": "Printing Ink", "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]},
-      "rule": {"role": "neutral", "displayName": "Paper Rule", "tonalRamp": ["oklch(15% 0.0238 84.59)", "oklch(26% 0.0238 84.59)", "oklch(38% 0.0238 84.59)", "oklch(49% 0.0238 84.59)", "oklch(61% 0.0238 84.59)", "oklch(72% 0.0238 84.59)", "oklch(84% 0.0238 84.59)", "oklch(95% 0.0238 84.59)"]},
-      "maroon": {"role": "primary", "displayName": "Date Maroon", "tonalRamp": ["oklch(15% 0.1418 25.40)", "oklch(26% 0.1418 25.40)", "oklch(38% 0.1418 25.40)", "oklch(49% 0.1418 25.40)", "oklch(61% 0.1418 25.40)", "oklch(72% 0.1418 25.40)", "oklch(84% 0.1418 25.40)", "oklch(95% 0.1418 25.40)"]},
-      "blue": {"role": "secondary", "displayName": "Editorial Cobalt", "tonalRamp": ["oklch(15% 0.2172 264.38)", "oklch(26% 0.2172 264.38)", "oklch(38% 0.2172 264.38)", "oklch(49% 0.2172 264.38)", "oklch(61% 0.2172 264.38)", "oklch(72% 0.2172 264.38)", "oklch(84% 0.2172 264.38)", "oklch(95% 0.2172 264.38)"]},
-      "red": {"role": "secondary", "displayName": "Editorial Crimson", "tonalRamp": ["oklch(15% 0.1905 27.52)", "oklch(26% 0.1905 27.52)", "oklch(38% 0.1905 27.52)", "oklch(49% 0.1905 27.52)", "oklch(61% 0.1905 27.52)", "oklch(72% 0.1905 27.52)", "oklch(84% 0.1905 27.52)", "oklch(95% 0.1905 27.52)"]},
-      "green": {"role": "secondary", "displayName": "Editorial Emerald", "tonalRamp": ["oklch(15% 0.1049 165.61)", "oklch(26% 0.1049 165.61)", "oklch(38% 0.1049 165.61)", "oklch(49% 0.1049 165.61)", "oklch(61% 0.1049 165.61)", "oklch(72% 0.1049 165.61)", "oklch(84% 0.1049 165.61)", "oklch(95% 0.1049 165.61)"]},
-      "gold": {"role": "secondary", "displayName": "Editorial Amber", "tonalRamp": ["oklch(15% 0.1574 58.32)", "oklch(26% 0.1574 58.32)", "oklch(38% 0.1574 58.32)", "oklch(49% 0.1574 58.32)", "oklch(61% 0.1574 58.32)", "oklch(72% 0.1574 58.32)", "oklch(84% 0.1574 58.32)", "oklch(95% 0.1574 58.32)"]},
-      "daylight-sky": {"role": "neutral", "displayName": "Daylight Sky", "tonalRamp": ["oklch(15% 0.0300 246.59)", "oklch(26% 0.0300 246.59)", "oklch(38% 0.0300 246.59)", "oklch(49% 0.0300 246.59)", "oklch(61% 0.0300 246.59)", "oklch(72% 0.0300 246.59)", "oklch(84% 0.0300 246.59)", "oklch(95% 0.0300 246.59)"]},
-      "daylight-sand": {"role": "neutral", "displayName": "Daylight Sand", "tonalRamp": ["oklch(15% 0.0400 88.20)", "oklch(26% 0.0400 88.20)", "oklch(38% 0.0400 88.20)", "oklch(49% 0.0400 88.20)", "oklch(61% 0.0400 88.20)", "oklch(72% 0.0400 88.20)", "oklch(84% 0.0400 88.20)", "oklch(95% 0.0400 88.20)"]},
-      "daylight-leaf": {"role": "neutral", "displayName": "Daylight Leaf", "tonalRamp": ["oklch(15% 0.0199 154.90)", "oklch(26% 0.0199 154.90)", "oklch(38% 0.0199 154.90)", "oklch(49% 0.0199 154.90)", "oklch(61% 0.0199 154.90)", "oklch(72% 0.0199 154.90)", "oklch(84% 0.0199 154.90)", "oklch(95% 0.0199 154.90)"]},
-      "utc-rail": {"role": "neutral", "displayName": "Chronology Slate", "tonalRamp": ["oklch(15% 0.0401 237.20)", "oklch(26% 0.0401 237.20)", "oklch(38% 0.0401 237.20)", "oklch(49% 0.0401 237.20)", "oklch(61% 0.0401 237.20)", "oklch(72% 0.0401 237.20)", "oklch(84% 0.0401 237.20)", "oklch(95% 0.0401 237.20)"]},
-      "utc-highlight": {"role": "secondary", "displayName": "Chronology Gold", "tonalRamp": ["oklch(15% 0.0874 87.99)", "oklch(26% 0.0874 87.99)", "oklch(38% 0.0874 87.99)", "oklch(49% 0.0874 87.99)", "oklch(61% 0.0874 87.99)", "oklch(72% 0.0874 87.99)", "oklch(84% 0.0874 87.99)", "oklch(95% 0.0874 87.99)"]},
-      "source-muted": {"role": "neutral", "displayName": "Source Umber", "tonalRamp": ["oklch(15% 0.0195 82.72)", "oklch(26% 0.0195 82.72)", "oklch(38% 0.0195 82.72)", "oklch(49% 0.0195 82.72)", "oklch(61% 0.0195 82.72)", "oklch(72% 0.0195 82.72)", "oklch(84% 0.0195 82.72)", "oklch(95% 0.0195 82.72)"]},
-      "brief-rule": {"role": "neutral", "displayName": "Brief Rule", "tonalRamp": ["oklch(15% 0.0204 84.59)", "oklch(26% 0.0204 84.59)", "oklch(38% 0.0204 84.59)", "oklch(49% 0.0204 84.59)", "oklch(61% 0.0204 84.59)", "oklch(72% 0.0204 84.59)", "oklch(84% 0.0204 84.59)", "oklch(95% 0.0204 84.59)"]},
-      "official": {"role": "tertiary", "displayName": "Institutional Green", "tonalRamp": ["oklch(15% 0.0949 153.38)", "oklch(26% 0.0949 153.38)", "oklch(38% 0.0949 153.38)", "oklch(49% 0.0949 153.38)", "oklch(61% 0.0949 153.38)", "oklch(72% 0.0949 153.38)", "oklch(84% 0.0949 153.38)", "oklch(95% 0.0949 153.38)"]},
-      "confirmed": {"role": "tertiary", "displayName": "Result Blue", "tonalRamp": ["oklch(15% 0.0800 242.09)", "oklch(26% 0.0800 242.09)", "oklch(38% 0.0800 242.09)", "oklch(49% 0.0800 242.09)", "oklch(61% 0.0800 242.09)", "oklch(72% 0.0800 242.09)", "oklch(84% 0.0800 242.09)", "oklch(95% 0.0800 242.09)"]},
-      "claim": {"role": "tertiary", "displayName": "Claim Brown", "tonalRamp": ["oklch(15% 0.0831 48.56)", "oklch(26% 0.0831 48.56)", "oklch(38% 0.0831 48.56)", "oklch(49% 0.0831 48.56)", "oklch(61% 0.0831 48.56)", "oklch(72% 0.0831 48.56)", "oklch(84% 0.0831 48.56)", "oklch(95% 0.0831 48.56)"]},
-      "white": {"role": "neutral", "displayName": "Label White", "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]}
+      "paper":{"role":"neutral","displayName":"Warm Newsprint","value":"#F7F3EB"},
+      "ink":{"role":"neutral","displayName":"Printing Ink","value":"#161616"},
+      "rule":{"role":"neutral","displayName":"Paper Rule","value":"#C8C0B0"},
+      "maroon":{"role":"primary","displayName":"Date and reported accounts","value":"#8E2424"},
+      "sky":{"role":"neutral","displayName":"Atlas water","value":"#DCEEFF"},
+      "blue":{"role":"secondary","displayName":"Editorial Cobalt","value":"#1D4ED8"},
+      "official":{"role":"tertiary","displayName":"Institutional account","value":"#145A32"},
+      "confirmed":{"role":"tertiary","displayName":"Reported result","value":"#1B4F72"},
+      "claim":{"role":"tertiary","displayName":"Unverified assertion","value":"#6E3B1E"}
     },
     "typographyMeta": {
-      "display": {"displayName": "Full Date", "purpose": "The single-line masthead date in bundled Playfair Display Bold."},
-      "display-month": {"displayName": "Italic Month", "purpose": "The maroon month in the separately registered PlayfairItalic face; explicitly styled italic in CSS."},
-      "headline": {"displayName": "Lead Headline", "purpose": "Playfair titles in the three lead reports."},
-      "headline-medium": {"displayName": "Medium Headline", "purpose": "Playfair titles in the two five-column illustrated rows."},
-      "body": {"displayName": "Brief Copy", "purpose": "Single-line lower-deck Inter copy, including its observed negative tracking."},
-      "body-lead": {"displayName": "Lead Explanation", "purpose": "Inter fact and impact lines with the lead-specific line height."},
-      "label": {"displayName": "Status Label", "purpose": "Full-size epistemic labels. CSS requests bold Inter while only its Regular file is registered."},
-      "source": {"displayName": "Lead Attribution", "purpose": "Lead source rows, with a bold outlet and a muted time; medium rows use the documented compact size."},
-      "fact-value": {"displayName": "Masthead Figure", "purpose": "Oswald values in the six-cell fact strip."},
-      "metric": {"displayName": "Illustration Figure", "purpose": "Oswald SVG text on a light lead-scene shelf; no CSS line-height token is inferred."}
+      "date":{"displayName":"Date","fontFamily":"Playfair","fontSize":"98px","lineHeight":1.4},
+      "month":{"displayName":"Italic month","fontFamily":"PlayfairItalic","fontSize":"98px","color":"#8E2424"},
+      "lead":{"displayName":"Lead headline","fontFamily":"Playfair","fontSize":"34px","lineHeight":1.4},
+      "medium":{"displayName":"Medium headline","fontFamily":"Playfair","fontSize":"23px","lineHeight":1.35},
+      "figure":{"displayName":"Scene figure","fontFamily":"Oswald","fontSize":"57px","lineHeight":1.25},
+      "brief":{"displayName":"Brief copy","fontFamily":"Inter","fontSize":"21px","lineHeight":1.35}
     },
-    "shadows": [],
-    "motion": [],
-    "breakpoints": []
+    "shadows":[],"motion":[],"breakpoints":[]
   },
   "components": [
-    {
-      "name": "Official Label",
-      "kind": "chip",
-      "refersTo": "badge-official",
-      "description": "Static institutional attribution label, not a control.",
-      "html": "<span class=\"ds-official\">OFFICIAL</span>",
-      "css": ".ds-official{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700;background:#145A32}"
-    },
-    {
-      "name": "Confirmed Label",
-      "kind": "chip",
-      "refersTo": "badge-confirmed",
-      "description": "Static reported-result label, not a control.",
-      "html": "<span class=\"ds-confirmed\">CONFIRMED</span>",
-      "css": ".ds-confirmed{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700;background:#1B4F72}"
-    },
-    {
-      "name": "Reported Label",
-      "kind": "chip",
-      "refersTo": "badge-reported",
-      "description": "Static outlet-account label using the existing maroon token.",
-      "html": "<span class=\"ds-reported\">REPORTED</span>",
-      "css": ".ds-reported{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700;background:var(--maroon,#8E2424)}"
-    },
-    {
-      "name": "Claim Label",
-      "kind": "chip",
-      "refersTo": "badge-claim",
-      "description": "Static label for an attributed unverified assertion.",
-      "html": "<span class=\"ds-claim\">CLAIM</span>",
-      "css": ".ds-claim{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700;background:#6E3B1E}"
-    },
-    {
-      "name": "Fact Summary",
-      "kind": "custom",
-      "refersTo": "fact-summary",
-      "description": "One cell of the six-column fact strip; the copy is a specimen, not edition data.",
-      "html": "<div class=\"ds-fact\"><strong class=\"ds-fact-value\">1,234</strong><span class=\"ds-fact-label\">Attributed figure · Outlet</span></div>",
-      "css": ".ds-fact{padding:5px 16px 7px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--rule,#C8C0B0);background:var(--paper,#F7F3EB);color:var(--ink,#161616);font-family:Inter,Arial,sans-serif}.ds-fact-value{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:31px;line-height:1.16;color:var(--maroon,#8E2424)}.ds-fact-label{font-size:16px;line-height:1.35;margin-top:3px;white-space:nowrap}"
-    },
-    {
-      "name": "Lead Report Frame",
-      "kind": "card",
-      "refersTo": "lead-report",
-      "description": "Lead typography and attribution excerpt. Edition-specific SVG art is deliberately outside this specimen; the full fixed card is documented in DESIGN.md.",
-      "html": "<article class=\"ds-lead\"><div class=\"ds-lead-meta\"><span class=\"ds-lead-place\"><b class=\"ds-lead-number\">01</b> Place</span><span class=\"ds-lead-badge\">REPORTED</span></div><h2 class=\"ds-lead-title\">A sourced lead headline</h2><p class=\"ds-lead-copy\">Attributed key fact</p><p class=\"ds-lead-why\">WHY IT MATTERS</p><p class=\"ds-lead-copy\">A concise impact line</p><div class=\"ds-lead-source\"><b>Outlet</b><span class=\"ds-lead-time\">Report time</span></div></article>",
-      "css": ".ds-lead{border:1px solid var(--rule,#C8C0B0);padding:13px;background:var(--paper,#F7F3EB);color:var(--ink,#161616);min-width:0;display:flex;flex-direction:column;font-family:Inter,Arial,sans-serif}.ds-lead-meta{height:25px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none}.ds-lead-place{font-size:17px;line-height:1.3;font-weight:700;white-space:nowrap}.ds-lead-number{font-family:Oswald,Arial,sans-serif;font-size:22px;display:inline-block;min-width:29px;color:var(--maroon,#8E2424)}.ds-lead-badge{display:inline-block;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700;background:var(--maroon,#8E2424)}.ds-lead-title{font-family:Playfair,Georgia,serif;font-size:32px;line-height:1.4;letter-spacing:-.015em;margin:11px 0 7px;font-weight:700;min-height:90px;text-wrap:balance}.ds-lead-copy{font-size:20px;line-height:1.42;margin:0;white-space:nowrap}.ds-lead-why{font-size:13px;line-height:1.4;color:var(--maroon,#8E2424);font-weight:700;margin:7px 0 1px}.ds-lead-source{font-size:14px;line-height:1.3;margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:5px;white-space:nowrap}.ds-lead-time{color:#4F493E}"
-    },
-    {
-      "name": "Medium Report Frame",
-      "kind": "card",
-      "refersTo": "medium-report",
-      "description": "Medium headline, fact, and attribution excerpt. The full card adds a 115px scene band with overlaid metadata, as documented in DESIGN.md.",
-      "html": "<article class=\"ds-medium\"><h2 class=\"ds-medium-title\">A sourced report headline</h2><p class=\"ds-medium-fact\">One attributed key fact</p><div class=\"ds-medium-source\"><b>Outlet</b><span class=\"ds-medium-time\">Report time</span></div></article>",
-      "css": ".ds-medium{border:1px solid var(--rule,#C8C0B0);padding:12px;background:var(--paper,#F7F3EB);color:var(--ink,#161616);min-width:0;display:flex;flex-direction:column;font-family:Inter,Arial,sans-serif}.ds-medium-title{font-family:Playfair,Georgia,serif;font-size:23px;line-height:1.4;font-weight:700;letter-spacing:-.01em;margin:5px 0 2px;min-height:65px;text-wrap:balance}.ds-medium-fact{font-size:15px;line-height:1.35;margin:0;white-space:nowrap}.ds-medium-source{font-size:12px;line-height:1.3;margin-top:auto;padding-top:3px;display:flex;justify-content:space-between;gap:5px;white-space:nowrap}.ds-medium-time{color:#4F493E}"
-    },
-    {
-      "name": "Brief Row",
-      "kind": "custom",
-      "refersTo": "brief-report",
-      "description": "Single-line lower-deck report with number, outlet, and a static epistemic letter. Sample copy only.",
-      "html": "<div class=\"ds-brief\"><b class=\"ds-brief-id\">14</b><span class=\"ds-brief-copy\">Concise report</span><span class=\"ds-brief-outlet\">· Outlet</span><b class=\"ds-brief-mini\" aria-label=\"REPORTED\">R</b></div>",
-      "css": ".ds-brief{height:41px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #DED7C9;white-space:nowrap;min-width:0;background:var(--paper,#F7F3EB);color:var(--ink,#161616);font-family:Inter,Arial,sans-serif}.ds-brief-id{font-family:Oswald,Arial,sans-serif;color:var(--maroon,#8E2424);font-size:20px;line-height:1.35;min-width:25px}.ds-brief-copy{font-size:20px;font-weight:400;line-height:1.35;white-space:nowrap;letter-spacing:-.015em}.ds-brief-outlet{font-size:14px;line-height:1.35;white-space:nowrap;color:#4F493E;margin-left:1px}.ds-brief-mini{font-size:11px;line-height:1.35;min-width:17px;text-align:center;padding:2px 3px;color:#fff;margin-left:auto;flex:none;background:var(--maroon,#8E2424)}"
-    },
-    {
-      "name": "Chronology Rail",
-      "kind": "custom",
-      "refersTo": "chronology-rail",
-      "description": "Static UTC strip; one sample update shows its type and color treatment, not a verified event time.",
-      "html": "<div class=\"ds-rail\"><strong class=\"ds-rail-title\">SUNDAY IN UTC</strong><span><b class=\"ds-rail-time\">00:00</b> Attributed update</span></div>",
-      "css": ".ds-rail{height:39px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 15px;font-family:Inter,Arial,sans-serif;font-size:17px;line-height:1.35}.ds-rail-title{font-family:Oswald,Arial,sans-serif;font-size:20px;letter-spacing:.04em}.ds-rail-time{color:#FFE4A3;font-weight:700}"
-    },
-    {
-      "name": "Date Check Frame",
-      "kind": "custom",
-      "refersTo": "date-check",
-      "description": "Static two-column exclusion footer, shown with structural specimen copy rather than edition claims.",
-      "html": "<div class=\"ds-date-check\"><div class=\"ds-date-label\">DATE<br>CHECK<small class=\"ds-date-small\">Kept out of<br>Sunday’s tally</small></div><div class=\"ds-date-content\"><p class=\"ds-date-excluded\"><b class=\"ds-date-accent\">ADJACENT DAY</b> Excluded report · Outlet</p><div class=\"ds-date-legend\"><span><i class=\"ds-date-badge\">REPORTED</i>outlet’s account</span><span>Illustrations are drawings.</span></div><p class=\"ds-date-tally\">Edition tally and date qualification</p></div></div>",
-      "css": ".ds-date-check{height:166px;border:2px solid var(--maroon,#8E2424);display:grid;grid-template-columns:151px 1fr;background:var(--paper,#F7F3EB);color:var(--ink,#161616);font-family:Inter,Arial,sans-serif}.ds-date-label{background:var(--maroon,#8E2424);color:#fff;font-family:Oswald,Arial,sans-serif;font-size:28px;line-height:1.6;display:flex;flex-direction:column;justify-content:center;padding:12px 16px}.ds-date-small{font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.4;margin-top:7px}.ds-date-content{padding:12px 15px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}.ds-date-excluded{font-size:19px;line-height:1.45;margin:0;white-space:nowrap}.ds-date-accent{color:var(--maroon,#8E2424)}.ds-date-legend{display:flex;align-items:center;gap:13px;font-size:15px;line-height:1.4;white-space:nowrap}.ds-date-badge{display:inline-block;font-size:11px;line-height:1.35;margin-right:3px;padding:3px 5px;color:#fff;font-weight:700;background:var(--maroon,#8E2424);white-space:nowrap}.ds-date-tally{font-size:16px;line-height:1.4;margin:0;white-space:nowrap}"
-    }
+    {"name":"Official label","kind":"chip","refersTo":"official","description":"Static institution attribution.","html":"<span class=\"status-official\">OFFICIAL</span>","css":".status-official{background:#145A32;color:#fff;font:700 13px/1.35 Inter,Arial,sans-serif;padding:4px 7px}"},
+    {"name":"Confirmed label","kind":"chip","refersTo":"confirmed","description":"Static reported-result attribution.","html":"<span class=\"status-confirmed\">CONFIRMED</span>","css":".status-confirmed{background:#1B4F72;color:#fff;font:700 13px/1.35 Inter,Arial,sans-serif;padding:4px 7px}"},
+    {"name":"Claim label","kind":"chip","refersTo":"claim","description":"A named party's unverified assertion.","html":"<span class=\"status-claim\">CLAIM</span>","css":".status-claim{background:#6E3B1E;color:#fff;font:700 13px/1.35 Inter,Arial,sans-serif;padding:4px 7px}"}
   ],
   "narrative": {
-    "northStar": "The Sunday Broadsheet",
-    "overview": "Warm newsprint, a dominant dated masthead, and bright outlined illustrations give this daily world-news image its newspaper character. The user pins the composition, palette, and font pairing. This document records their implemented expression in `index.html`; the binding surface sequence also lives in `.makefun-kit/direction.md`.\n\nThe system is dense, flat, and editorial. Hairline rules organize reports on a continuous paper ground. Serif headlines, condensed figures, and sans-serif explanatory text have distinct jobs; source lines and epistemic labels remain part of each report's visual structure. The deliverable is a static square image exported from fixed-size HTML.",
-    "keyCharacteristics": [
-      "Warm paper and dark ink with maroon date emphasis.",
-      "Bright daylight illustration grounds and saturated scene accents.",
-      "Playfair headlines, Oswald figures, and Inter explanatory text.",
-      "Sharp rectangular report frames separated by fine rules.",
-      "Visible attribution, epistemic status, and adjacent-day exclusions."
-    ],
-    "rules": [
-      {"name": "The Pinned Palette Rule", "body": "Retain the warm paper, maroon date emphasis, saturated editorial accents, and luminous daylight grounds chosen by the user.", "section": "colors"},
-      {"name": "The Three Families Rule", "body": "Preserve Playfair for the date and report headlines, Oswald for display figures and compact section labels, and Inter for explanatory text and attribution.", "section": "typography"},
-      {"name": "The Fixed Canvas Rule", "body": "Preserve the user's square export composition; document its fixed geometry without adding responsive reflow or app behavior.", "section": "layout"}
-    ],
-    "dos": [
-      "Do preserve the user's fixed square broadsheet composition and reading order.",
-      "Do keep the warm paper, dark ink, maroon date, and bright scene palette.",
-      "Do retain the bundled Playfair, Oswald, and Inter role assignments.",
-      "Do keep an outlet and explicit epistemic status visually attached to each report.",
-      "Do preserve fine rules, sharp corners, and the distinction between map origins and event locations."
-    ],
-    "donts": [
-      "Don't replace the pinned grid with responsive app layouts or interactive controls.",
-      "Don't turn static status labels into filter pills or action buttons.",
-      "Don't substitute soft shadows, rounded panels, or muted scene grounds for the chosen print treatment.",
-      "Don't imply that a reported update time is necessarily the event time.",
-      "Don't treat the documented geometry or a bounds check as proof of thumbnail readability or factual accuracy."
-    ]
+    "northStar":"The Sunday Broadsheet",
+    "overview":"A bright newsprint masthead, three equal atmospheric narrative leads, ten smaller illustrated reports, and a lower atlas beside two columns of sourced briefs.",
+    "keyCharacteristics":["Explicit Sunday date","46 sourced reports","12 represented regions","34 represented fields","Full epistemic labels","UTC chronology and date exclusions"],
+    "rules":[{"name":"User's fixed canvas","body":"Preserve the pinned 2048-square section coordinates and 1024-square export.","section":"layout"},{"name":"Attribution","body":"Distinguish claims, reported offers, institutional accounts and results; qualify source time versus event time.","section":"copy"}],
+    "dos":["Derive map markers and counts from the ledger","Keep report IDs and locations aligned","Use local bundled font faces"],
+    "donts":["Do not treat the ceasefire offer as an agreement","Do not present the Hormuz assertion as verified","Do not equate full-size geometry checks with thumbnail legibility"]
   }
 }

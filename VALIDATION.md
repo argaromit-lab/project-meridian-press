@@ -1,93 +1,86 @@
-# Local checkpoint: critic gate not passed
+# Local upgrade checkpoint
 
-This is a local candidate, not a submitted or officially ranked entry. The
-user's stop gate forbids pushing or submitting before a later exact
-`lanjut submit`. Four bounded visual passes have been completed; the best
-candidate is retained even though the requested critic threshold was missed.
+The original project now contains 46 reports, 12 represented geographic regions
+and 34 represented reporting fields. This is a local candidate; no push or
+submission was performed. Four bounded comparison passes are complete. The
+requested visual score above 90 remains unmet.
 
-## Contract and structural checks
+## Executed artifact checks
 
-- 43 editorial report IDs and 43 distinct event keys.
-- 11 geographic region labels and 20 topical field labels represented.
-- Three lead cards plus the top-right geographic locator.
-- Ten further illustrated cards in a 5 × 2 grid; 115px illustration panels.
-- Thirty 20px Inter briefs, in three columns of ten.
-- Thirteen numbered pins and thirty dots match the ledger coordinates.
-- Six adjacent-day exclusions and all four epistemic categories are present.
-- All five bundled fonts pass the browser's font-loading checks.
-- DOM geometry audit: zero clipped text boxes, zero overlapping text boxes,
-  at least 12px card padding, no browser script or failed-request errors.
-- Final image: PNG, 1024 × 1024, 221,576 bytes, below the user's 350,000-byte cap.
+- PNG: 1024 × 1024, 252,679 bytes, below 350,000 bytes.
+- Two independent cold browser renders produced identical SHA-256:
+  `56041920b6d7b1549e5582029021c42d0eafb3c8eb9414624ad2f0194f507485`.
+- Two isolated Linux containers, network disabled and repository read-only,
+  exited 0 and produced that same hash. PNG chunk checksums passed.
+- All four active local font faces passed `document.fonts.check()`.
+- DOM text ranges and SVG `getBBox()` / client rectangles found zero overlapping
+  or clipped text; minimum card padding is 12px. No console or network errors.
+- Three equal leads and ten 115px medium illustration panels occupy the exact
+  requested vertical bands. The lower deck contains two columns of 17 and 16
+  briefs; pins 1–13 and dots 14–46 match the ledger. All IDs occur once.
+- Brief copy is 21px on the source canvas; outlets are 13px, full status labels
+  12px. The source is reduced by half for the final image.
+- The independent review measured white-on-status contrast at 8.27–9.10:1.
+  Claims of pale status colors were contradicted by measured colors.
 
-The tally is a taxonomy check, not proof of balanced world coverage or an
-independent fact check. The page has no Latin America/Caribbean event location;
-the Brazil skiing result occurred in Colorado. At 300px, secondary briefs and
-source labels are too small to read comfortably. The local checks do not
-establish full compliance with the user's thumbnail-legibility requirement.
+## Local comparison scorecard
 
-The final working-tree kit check returned `ok: true`, with no failed checks.
-Its authorship check credited 1,056 of 1,111 counted lines (95.0%), above the
-user's 90% floor, with no copied or pasted lines. The independent reviewer
-resolved four attribution corrections; Sara Duterte's remaining status issue
-was subsequently repaired conservatively to REPORTED. These checks do not
-override the failed visual critic gate.
+The refreshed #1 reference is kevin's 46-report entry, provisionally 99.1897%
+and 316,325 bytes. Its official win rate is not comparable to local critic
+scores and is not a score for this candidate.
 
-## Critic results
+| Pass | Measured change | Groq | Gemini |
+| --- | --- | ---: | ---: |
+| Existing baseline | 43-report prior checkpoint | 62 | 82 |
+| H1 | Three wide leads, new scenes and lower atlas | 38 | 88 |
+| H2 | Larger locator, clearer scene labels and bold location prefixes | 88 | 88 |
+| H3 | Larger brief/status text and higher coastline contrast | HTTP 429 | 85 |
+| Final correction | Accurate OPEC wording, separate Kyiv times and qualified locator | HTTP 429 | 88 |
 
-| Pass | Candidate change | Groq | Gemini | Mistral |
-|---|---|---:|---:|---|
-| 1 / H0–H1 | Initial fixed-grid candidate, font and geometry repairs | 12 | Not called | No live priced vision match |
-| 2 / H2 | Natural Earth coastline, larger lead numerals, RGB-equivalent critic inputs | 52 | 42 | Priced model IDs returned 403 |
-| 3 / H3 | Smaller date, larger lead area, firmer status labels, stronger dated selections | 58 | 45 | No live priced vision match |
-| 4 / best | Explicit lead context, more informative briefs, larger map numbers | 62 | 82 | No live priced vision match |
+Groq used `qwen/qwen3.8-27b`; Gemini used `gemini-3.1-flash-lite`.
+Mistral's live vision catalog had no intersection with the current official
+make.fun pricing table, so no Mistral score exists. Latest Groq success is
+the H2 review, not a review of the final bytes. H1's unfavorable score remains
+recorded even though its monochrome allegation contradicted the actual image.
+Subsequent RGB transport preserves every decoded candidate pixel, with hashes
+recorded separately. No review prompt or scoring threshold was weakened.
 
-Groq used `qwen/qwen3.8-27b`; Gemini used `gemini-3.1-flash-lite`. These are
-local comparisons with the public dev #1, not official make.fun verdicts.
-**The requirement that every critic score above 90 is not met.** Mistral
-could not provide a priced accessible review, so the required provider set
-also is not satisfied.
+The final correction retains the validated layout and readability improvements
+while resolving source-grounded editorial defects. OPEC targets are described
+as undisclosed; the image does not claim they were never set. The video meeting
+uses an explicitly representative Riyadh locator. Kyiv's interview is timed
+10:25 and its separate drone report 12:44 UTC. Shenzhou's Sunday 21:21 UTC
+landing is distinguished from Monday's Beijing arrival.
 
-Each critic's full prose and three suggestions is preserved in
-`.makefun-kit/critic-pass1.log` through `critic-pass4.log`. The main remaining
-critic concerns are generic illustration detail, secondary type at 300px,
-the compact map, and the brief status-code legend. Some suggestions would
-change the user's pinned grid or typography and were not applied.
+## Deterministic design detector
 
-The independent auditor's disposition was FIX. A subsequent editorial-only
-repair restored the claim speaker on Myanmar, the lawyer on Sara Duterte's
-planned testimony, the hospital on Gaza, and Russian officials on Belgorod.
-It also corrected the Starlink corroboration note. No fifth critic pass was
-run; the table records the fourth-pass image before those attribution repairs,
-not a newly scored final artifact.
+Verdict: PASS, severity 0, zero gating findings, five advisories, zero external
+stylesheets. The user deliberately pins the KPI/date labels and Inter face.
 
-The auditor's targeted verdict resolved four attribution corrections and
-flagged Sara Duterte's OFFICIAL classification as still too strong. That row
-was then conservatively changed to REPORTED in both display copy and ledger.
+| Guard | Hits | Action | Reason |
+| --- | ---: | --- | --- |
+| `row-kicker-eyebrow` | 4 advisory | Retained | KPI labels and exclusion dates serve the user's explicit structure |
+| `overused-font-stack` | 1 advisory | Retained | Inter is the requested bundled body face |
 
-## Evidence and editorial limits
+The initial detector also found two tiny-label hits and one map-frame border
+hit. Labels were enlarged through direct native edits, as the user requires;
+the map frame has a visible deliberate exception. The repeated check passed.
 
-The ledger distinguishes source publication/update times from event times.
-It does not invent an exact minute where the report exposes none. Some
-rolling-roundup sections have a known Sunday event date but no separate
-publication timestamp; those sections do not inherit the roundup's initial
-timestamp as their own. Independent corroboration is not established merely
-because a row is labelled CONFIRMED; that label follows the defined reported
-result category. Earlier-event updates and Sunday first-publication features
-are weaker than unambiguously new Sunday events and remain review risks.
+## Scope and evidence
 
-## Local evidence paths
+At 300px the date, lead pictures and dominant figures retain the main hierarchy.
+All 46 briefs and source details are not comfortably readable at that size;
+full-size geometry checks do not establish thumbnail legibility. The regions
+and fields are represented editorial categories, not proof of balanced coverage.
 
-- `.makefun-kit/audit.json`: source, ID, map, font and geometry audit.
-- `.makefun-kit/render-determinism.json`: final two-render hash comparison.
-- `.makefun-kit/runtime-results.json`: two isolated no-network, read-only
-  Python container runs using the exact image digest from the kit.
-- `.makefun-kit/anti-slop-after.json`: deterministic design-detector output.
-- `.makefun-kit/kit-check.json`: kit pre-submit check, with the scope and skips
-  it actually reports; no official grading is implied.
-- `.makefun-kit/transcripts.tar.gz`: local harness-log bundle, never a
-  reconstructed transcript. It must be refreshed if the work changes.
+Evidence is retained under `.makefun-kit/`: `upgrade-final-audit.json`,
+`upgrade-determinism.json`, `runtime-results.json`, `upgrade-anti-slop-final.json`,
+`upgrade-critic-*.log`, `upgrade-final-rgb.json` and `upgrade-plan.md`.
+Kit transcript checks use original harness exports with provider usage and the
+recorded tool calls. The full harness system prompt is not exposed by those
+exports; that gap is declared explicitly, and the actual instruction files are
+bundled. The kit's final result is retained in `upgrade-kit-check.json`.
 
-The system-prompt export limitation is declared using the kit's accepted
-`--gap system-prompt` mechanism. The user's AGENTS.md is collected as an
-instruction file, not mislabelled as the complete system prompt. No login,
-push, submission, entry signature or payment was performed in this run.
+Only the competition server can confirm final public-repository, transcript
+provenance and official ranking acceptance. Nothing in these local measurements
+claims a successful submission or a critic score above 90.

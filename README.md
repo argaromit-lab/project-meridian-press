@@ -8,6 +8,11 @@ A dated, attributed visual digest of Sunday 29 November 2026. The broadsheet
 distinguishes reported facts, official statements and disputed claims, with a
 locator map and an explicit check against adjacent-day stories.
 
+The upgraded edition contains 46 reports across 12 regions and 34 reporting
+fields: three equal illustrated leads, ten medium reports, and a lower atlas
+beside two columns of sourced briefs. See `VALIDATION.md` for executed checks
+and the local critic threshold that remains unmet.
+
 ## Run it
 
 ```sh
@@ -25,8 +30,8 @@ network, third-party package or font at submission runtime.
 available, date intervals where an outlet exposes no time, and adjacent-day
 exclusions. Publication time is not silently presented as an event time.
 
-`index.html` is the authored 2048×2048 source composition. Its five bundled
-font files come from the user's shared font library. With the shared render
+`index.html` is the authored 2048×2048 source composition. Four active faces
+load from the original project's bundled fonts. With the shared render
 tools already installed, the requested render command is:
 
 ```sh

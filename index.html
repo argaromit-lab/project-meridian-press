@@ -6,175 +6,215 @@
 <title>Sunday 29 November 2026 | The world in one day</title>
 <style>
 @font-face{font-family:Playfair;src:url('fonts/PlayfairDisplay-Bold.ttf') format('truetype');font-weight:700;font-display:block}
-@font-face{font-family:PlayfairItalic;src:url('fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-style:italic;font-display:block}
+@font-face{font-family:PlayfairItalic;src:url('fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-style:italic;font-weight:400;font-display:block}
 @font-face{font-family:Oswald;src:url('fonts/Oswald-Bold.ttf') format('truetype');font-weight:700;font-display:block}
 @font-face{font-family:Inter;src:url('fonts/Inter-Regular.ttf') format('truetype');font-weight:400;font-display:block}
-@font-face{font-family:Fraunces;src:url('fonts/Fraunces-Black.ttf') format('truetype');font-weight:900;font-display:block}
-:root{--paper:#F7F3EB;--ink:#161616;--rule:#C8C0B0;--maroon:#8E2424;--blue:#1D4ED8;--red:#B91C1C;--green:#047857;--gold:#D97706}
-*{box-sizing:border-box}html,body{margin:0;width:2048px;height:2048px;background:var(--paper);color:var(--ink)}
-body{font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#DCEEFF;color:#161616}
-main{width:2048px;height:2048px;padding:28px 32px 30px;display:flex;flex-direction:column;gap:16px}
-header{height:294px;flex:none;border-top:5px solid var(--ink)}
-h1{--slop-allow:multicolor-heading mixed-style-headline;font-family:Playfair,Georgia,serif;font-weight:700;font-size:76px;line-height:1.4;letter-spacing:-.025em;white-space:nowrap;margin:5px 0 5px}
-h1 .month{color:var(--maroon);font-family:PlayfairItalic,Georgia,serif;font-weight:400;font-style:italic}
-.dek{font-size:22px;line-height:1.35;margin:0 0 9px;white-space:nowrap}
-.facts{height:72px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:repeat(6,1fr)}
-.factbox{padding:5px 16px 7px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--rule)}.factbox:last-child{border-right:0}
-.factbox strong{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:31px;line-height:1.16;color:var(--maroon)}
-.factbox span{font-size:16px;line-height:1.35;margin-top:3px;white-space:nowrap}
-.region-strip{height:24px;display:flex;align-items:center;gap:18px;font-size:15px;line-height:1.3;white-space:nowrap}
-.region-strip b{font-weight:700;color:var(--maroon)}
-.rail{height:39px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 15px;font-size:17px;line-height:1.35}
-.rail strong{font-family:Oswald,Arial,sans-serif;font-size:20px;letter-spacing:.04em}.rail b{color:#FFE4A3;font-weight:700}
-.leads{height:494px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;flex:none}
-.story{--slop-allow:redundant-border;position:relative;border:1px solid var(--rule);padding:13px;background:var(--paper);min-width:0;min-height:0}
-.lead{display:flex;flex-direction:column}
-.meta{height:25px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none}
-.place{font-size:17px;line-height:1.3;font-weight:700;white-space:nowrap}
-.number{font-family:Oswald,Arial,sans-serif;font-size:22px;display:inline-block;min-width:29px;color:var(--maroon);vertical-align:baseline}
-.badge{display:inline-block;font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.35;padding:4px 7px 3px;color:#fff;white-space:nowrap;font-weight:700}
+:root{--paper:#F7F3EB;--ink:#161616;--rule:#C8C0B0;--maroon:#8E2424;--blue:#1D4ED8;--red:#B91C1C;--green:#047857;--sky:#DCEEFF}
+*{box-sizing:border-box}html,body{width:2048px;height:2048px;margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#DCEEFF;color:var(--ink)}
+main{position:relative;width:2048px;height:2048px}h1,h2,p{margin:0}h1,h2{text-wrap:balance}p{text-wrap:pretty}
+header,.leads,.medium,.lower,footer{position:absolute;left:28px;right:28px}
+header{top:9px;height:301px;border-top:5px solid var(--ink)}
+h1{--slop-allow:multicolor-heading mixed-style-headline;font-family:Playfair,Georgia,serif;font-size:98px;font-weight:700;line-height:1.4;letter-spacing:-.025em;white-space:nowrap;text-align:center;height:137px}
+h1 .month{font-family:PlayfairItalic,Georgia,serif;font-weight:400;font-style:italic;color:var(--maroon)}
+.dek{height:26px;font-size:20px;line-height:1.3;text-align:center;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(6,1fr);height:71px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.factbox{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:2px 12px;border-right:1px solid var(--rule)}.factbox:last-child{border-right:0}
+.factbox strong{font-family:Oswald,Arial,sans-serif;font-size:31px;line-height:1.4;color:var(--maroon)}
+.factbox span{font-size:14px;line-height:1.35;white-space:nowrap;margin-top:3px}
+.region-strip{height:32px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.region-strip span{font-size:13px;line-height:1.3;padding:3px 11px;border-radius:12px;color:#fff;white-space:nowrap}
+.r-europe{background:#1B4F72}.r-east{background:#8E2424}.r-mideast{background:#6E3B1E}.r-africa{background:#145A32}.r-asia{background:#345078}.r-pacific{background:#165F69}.r-america{background:#59406B}
+.rail{height:30px;background:#203847;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 13px;font-size:15px;line-height:1.35;white-space:nowrap}
+.rail strong{font-family:Oswald,Arial,sans-serif;font-size:18px;letter-spacing:.025em}.rail b{color:#FFE4A3;margin-right:5px}
+.leads{top:320px;height:465px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.story{--slop-allow:redundant-border;border:1px solid var(--rule);background:var(--paper);padding:12px;min-width:0;min-height:0;position:relative}
+.lead{display:flex;flex-direction:column;padding:14px}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:8px;height:25px;flex:none}
+.place{font-size:16px;font-weight:700;line-height:1.35;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.number{font-family:Oswald,Arial,sans-serif;font-size:23px;line-height:1.3;color:var(--maroon)}
+.badge{display:inline-block;color:#fff;font-size:13px;font-weight:700;line-height:1.35;white-space:nowrap;padding:4px 7px;font-style:normal}
 .OFFICIAL{background:#145A32}.CONFIRMED{background:#1B4F72}.REPORTED{background:#8E2424}.CLAIM{background:#6E3B1E}
-.art{display:block;width:100%;height:218px;margin-top:8px;border:1px solid #C8C0B0;flex:none}
-.lead h2{font-family:Playfair,Georgia,serif;font-size:32px;line-height:1.4;letter-spacing:-.015em;margin:11px 0 7px;font-weight:700;min-height:90px}
-.lead p{font-size:20px;line-height:1.42;margin:0;white-space:nowrap}
-.lead .why-label{font-family:Inter,Arial,sans-serif;font-size:13px;line-height:1.4;color:var(--maroon);font-weight:700;margin-top:7px;margin-bottom:1px}
-.source{font-size:14px;line-height:1.3;margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:5px;white-space:nowrap}
-.source b{font-weight:700}.source time{color:#4F493E}
-.mapcard{display:flex;flex-direction:column;padding:15px 13px 12px}
-.mapcard h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px}
-.mapintro{font-size:16px;line-height:1.4;margin:0 0 8px}
-.world{display:block;width:100%;height:219px;background:#DCEEFF;flex:none}
-.map-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 6px;padding:8px 0 0;font-size:13px;line-height:1.4}
-.map-key span{white-space:nowrap}.map-key b{color:var(--maroon);font-family:Oswald,Arial,sans-serif;font-size:15px;margin-right:5px}
-.mapnote{font-size:13px;line-height:1.4;margin:auto 0 0;padding-top:7px}
-.medium{height:518px;flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,251px);gap:16px}
-.medium .story{padding:12px;display:flex;flex-direction:column}
-.medium .meta{height:23px;position:absolute;top:17px;left:17px;right:17px}.medium .place{font-size:14px;background:#F7F3EB;padding:1px 5px}.medium .number{font-size:20px;min-width:25px}
-.medium .badge{font-size:12px;padding:3px 5px;line-height:1.3}
-.medium .art{height:115px;margin-top:0}
-.medium h2{font-family:Playfair,Georgia,serif;font-size:23px;line-height:1.4;font-weight:700;letter-spacing:-.01em;margin:5px 0 2px;min-height:65px}
-.medium .keyfact{font-size:15px;line-height:1.35;margin:0;white-space:nowrap}
-.medium .source{font-size:12px;line-height:1.3;padding-top:3px}
-.lower{height:450px;flex:none;border-top:3px solid var(--ink)}
-.lower-heading{height:36px;display:flex;justify-content:space-between;align-items:center;font-size:17px;line-height:1.3}
-.lower-heading h2{font-family:Oswald,Arial,sans-serif;font-size:24px;line-height:1.25;letter-spacing:.01em;margin:0;font-weight:700}
-.brief-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:410px;gap:18px}
-.brief-column{min-width:0;border-right:1px solid var(--rule);padding-right:15px}.brief-column:last-child{border-right:0;padding-right:0}
-.brief{height:41px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #DED7C9;white-space:nowrap;min-width:0}
-.brief .id{font-family:Oswald,Arial,sans-serif;color:var(--maroon);font-size:20px;line-height:1.35;min-width:25px}
-.brief .copy{font-family:Inter,Arial,sans-serif;font-size:20px;line-height:1.35;white-space:nowrap;letter-spacing:-.015em}
-.brief .outlet{font-size:14px;line-height:1.35;white-space:nowrap;color:#4F493E;margin-left:1px}
-.brief .mini{font-size:11px;line-height:1.35;min-width:17px;text-align:center;padding:2px 3px;color:#fff;margin-left:auto;flex:none}
-footer{height:166px;flex:none;border:2px solid var(--maroon);display:grid;grid-template-columns:151px 1fr}
-.date-label{background:var(--maroon);color:#fff;font-family:Oswald,Arial,sans-serif;font-size:28px;line-height:1.6;display:flex;flex-direction:column;justify-content:center;padding:12px 16px}
-.date-label small{font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.4;margin-top:7px}
-.footcontent{padding:12px 15px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
-.excluded{font-size:19px;line-height:1.45;margin:0;white-space:nowrap}.excluded b{color:var(--maroon)}
-.legend{display:flex;align-items:center;gap:13px;font-size:15px;line-height:1.4;white-space:nowrap}
-.legend .badge{font-size:11px;margin-right:3px;padding:3px 5px}.tally{font-size:16px;line-height:1.4;margin:0;white-space:nowrap}
-svg text{font-family:Inter,Arial,sans-serif;fill:#161616}svg .display{font-family:Oswald,Arial,sans-serif;font-weight:700;letter-spacing:-.02em}svg .small{font-size:12px;font-weight:700}
+.art-panel{position:relative;flex:none;min-width:0;background:#203847}
+.lead .art-panel{height:222px;margin-top:7px}
+.art{display:block;width:100%;height:100%}
+.callout{position:absolute;bottom:10px;left:14px;color:#fff;max-width:calc(100% - 28px)}
+.callout strong{font-family:Oswald,Arial,sans-serif;font-weight:700;font-size:57px;line-height:1.25;display:block;white-space:nowrap}
+.callout span{font-size:14px;line-height:1.35;display:block;white-space:nowrap;color:#FFF3D6;margin-top:7px}
+.lead h2{font-family:Playfair,Georgia,serif;font-weight:700;font-size:34px;line-height:1.4;letter-spacing:-.015em;margin:7px 0 3px;min-height:95.2px}
+.summary{font-size:18.5px;line-height:1.4;white-space:nowrap}
+.source{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14px;line-height:1.35;margin-top:auto;padding-top:5px;white-space:nowrap}
+.source b{font-weight:700}.source time{color:#514C44}
+.medium{top:800px;height:505px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,245px);gap:15px 16px}
+.medium .story{display:flex;flex-direction:column}
+.medium .art-panel{height:115px}
+.art-labels{position:absolute;top:6px;left:6px;right:6px;display:flex;align-items:center;justify-content:space-between;gap:4px}
+.art-labels .identity{display:flex;align-items:center;gap:3px;white-space:nowrap}
+.art-labels .number{color:#fff;background:#161616;font-size:16px;line-height:1.35;padding:2px 5px}
+.art-labels .metric{font-family:Oswald,Arial,sans-serif;font-size:16px;font-weight:700;line-height:1.35;color:#161616;background:#fff;padding:2px 6px}
+.art-labels .badge{font-size:12px;line-height:1.35;padding:3px 5px}
+.medium h2{font-family:Playfair,Georgia,serif;font-size:23px;font-weight:700;line-height:1.35;letter-spacing:-.01em;margin:3px 0 2px;min-height:62.1px}
+.keyfact{font-size:14px;line-height:1.35;white-space:nowrap}
+.medium .source{font-size:12px;line-height:1.35;padding-top:1px;gap:4px}
+.lower{top:1320px;height:620px;border-top:3px solid var(--ink)}
+.lower-heading{height:42px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lower-heading h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.25}
+.lower-heading p{font-size:16px;line-height:1.35;white-space:nowrap}
+.lower-grid{display:grid;grid-template-columns:38fr 62fr;gap:20px;height:575px}
+.mapcard{padding:16px;display:flex;flex-direction:column}
+.mapcard h2{font-family:Playfair,Georgia,serif;font-size:30px;line-height:1.25}
+.mapintro{font-size:15px;line-height:1.4;margin-top:5px}
+.atlas{display:grid;grid-template-columns:minmax(0,1fr) 148px;gap:10px;margin-top:14px;align-items:start}
+.world{--slop-allow:redundant-border;display:block;width:100%;height:322px;background:#DCEEFF;border:1px solid #ACBEBC}
+.map-key{display:flex;flex-direction:column;gap:0;font-size:15px;line-height:1.4}
+.map-key span{height:24.75px;display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+.map-key b{font-family:Oswald,Arial,sans-serif;font-size:17px;min-width:19px;color:var(--maroon)}
+.map-detail{margin-top:10px;padding-top:10px;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:15px;line-height:1.5}
+.map-detail strong{display:block;font-family:Oswald,Arial,sans-serif;font-size:22px;line-height:1.3;margin-bottom:3px}
+.mapnote{font-size:14px;line-height:1.45;margin-top:auto;padding-top:8px}
+.brief-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;min-width:0}
+.brief-column{min-width:0}
+.brief{height:33.65px;display:flex;align-items:center;gap:5px;border-bottom:1px solid #DCD4C6;white-space:nowrap;min-width:0}
+.brief .id{font-family:Oswald,Arial,sans-serif;font-size:20px;line-height:1.35;min-width:24px;color:var(--maroon)}
+.brief .copy{font-size:21px;line-height:1.35;letter-spacing:-.025em;white-space:nowrap}
+.brief .copy strong{font-weight:700}
+.brief .outlet{font-size:13px;line-height:1.35;color:#514C44;white-space:nowrap}
+.brief .badge{font-size:12px;line-height:1.35;padding:3px 5px;margin-left:auto;flex:none}
+footer{top:1955px;height:93px;border:2px solid var(--maroon);display:grid;grid-template-columns:178px minmax(0,1fr)}
+.date-label{display:flex;flex-direction:column;justify-content:center;padding:8px 14px;background:var(--maroon);color:#fff;font-family:Oswald,Arial,sans-serif;font-size:27px;line-height:1.3}
+.date-label span{font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.4}
+.footcontent{padding:7px 12px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.excluded{font-size:14px;line-height:1.4;white-space:nowrap}.excluded b{color:var(--maroon)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.legend{display:flex;align-items:center;gap:10px;font-size:12px;line-height:1.35;white-space:nowrap}
+.legend .badge{font-size:11px;padding:2px 4px;margin-right:3px}.tally{font-family:Oswald,Arial,sans-serif;font-size:22px;font-weight:700;line-height:1.3;white-space:nowrap}
+svg text{font-family:Inter,Arial,sans-serif}
 </style>
 <script src="edition.js"></script>
-<style id="gesso-text-wrap">h1,h2,h3{text-wrap:balance}p,li,figcaption,blockquote{text-wrap:pretty}</style>
-<style id="gesso-font-smoothing">html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}</style>
 </head>
 <body>
 <main id="page">
 <header>
   <h1 data-slop-allow="multicolor-heading mixed-style-headline">Sunday 29 <span class="month">November</span> 2026</h1>
-  <p class="dek">Spain turns right. Congo’s health emergency deepens. Myanmar’s civilian toll rises. A Sunday told with sources.</p>
+  <p class="dek">Spain swings right. Iran claims ships hit mines. Kyiv offers a ceasefire. The world’s Sunday, with sources.</p>
   <div class="facts">
-    <div class="factbox"><strong>134 + 52</strong><span>Spain: PP + Vox seats · Reuters</span></div>
-    <div class="factbox"><strong>6,025</strong><span>DR Congo: Ebola deaths · Reuters</span></div>
-    <div class="factbox"><strong>70+</strong><span>Myanmar toll · opposition via AP</span></div>
-    <div class="factbox"><strong>54.3% YES</strong><span>Swiss arms exports vote · SWI</span></div>
-    <div class="factbox"><strong>245 RESCUED</strong><span>Off Crete on Sunday · Reuters</span></div>
-    <div class="factbox"><strong>4 IN A ROW</strong><span>Italy’s Davis Cup titles · TNB</span></div>
+    <div class="factbox"><strong>186 SEATS</strong><span>Spain · PP + Vox · Reuters</span></div>
+    <div class="factbox"><strong>3 TANKERS</strong><span>Hormuz · Iran’s claim · Al Jazeera</span></div>
+    <div class="factbox"><strong>6,025 DEAD</strong><span>Congo · government tally · Reuters</span></div>
+    <div class="factbox"><strong>70+ KILLED</strong><span>Myanmar · opposition claim · AP</span></div>
+    <div class="factbox"><strong>54.3% YES</strong><span>Swiss arms-export vote · SWI</span></div>
+    <div class="factbox"><strong>2–1 DAVIS CUP</strong><span>Italy beats Spain · Today News Brief</span></div>
   </div>
-  <div class="region-strip"><b>43 STORIES</b><span>11 regions</span><span>20 fields</span><span>Europe</span><span>Middle East</span><span>North / Central / East / Southern Africa</span><span>South / East / Southeast Asia</span><span>Oceania</span><span>North America</span></div>
-  <div class="rail"><strong>SUNDAY IN UTC</strong><span><b>06:25</b> NZ coalition talks reported</span><span><b>11:55</b> Ebola tally reported</span><span><b>15:42</b> Crew undock</span><span><b>22:16</b> Davis Cup result reported</span><span><b>23:54</b> Spain result update</span></div>
+  <div class="region-strip" aria-label="Twelve reporting regions">
+    <span class="r-europe">W. Europe</span><span class="r-east">E. Europe</span><span class="r-mideast">Middle East</span><span class="r-africa">N. Africa</span><span class="r-africa">Central Africa</span><span class="r-africa">E. Africa</span><span class="r-africa">S. Africa</span><span class="r-asia">South Asia</span><span class="r-asia">East Asia</span><span class="r-asia">SE Asia</span><span class="r-pacific">Oceania</span><span class="r-america">N. America</span>
+  </div>
+  <div class="rail"><strong>THE DAY IN UTC</strong><span><b>06:25</b>NZ coalition report</span><span><b>10:25</b>Kyiv offer reported</span><span><b>15:47</b>Cygnus launch</span><span><b>21:21</b>Shenzhou lands</span><span><b>23:54</b>Spain update</span></div>
 </header>
-<section class="leads" id="leads" aria-label="The three lead reports and locator map"></section>
+<section class="leads" id="leads" aria-label="Three lead reports"></section>
 <section class="medium" id="medium" aria-label="Ten further illustrated reports"></section>
 <section class="lower">
-  <div class="lower-heading"><h2>Also on Sunday</h2><span>30 further reports · every line names its source · O official / C confirmed / R reported / K claim</span></div>
-  <div class="brief-columns" id="briefs"></div>
+  <div class="lower-heading"><h2>Also on Sunday</h2><p>33 more reports · each line names its source · event locations and reporting origins on the map</p></div>
+  <div class="lower-grid"><aside class="story mapcard" id="locator" aria-label="World locator"></aside><div class="brief-columns" id="briefs"></div></div>
 </section>
 <footer>
-  <div class="date-label">DATE<br>CHECK<small>Kept out of<br>Sunday’s tally</small></div>
+  <div class="date-label">DATE CHECK<span>UTC edition</span></div>
   <div class="footcontent">
-    <p class="excluded"><b>28 NOV</b> Kunar school blast · Russia’s 1,246-drone claim · Peru/Ecuador flood report · Yale aging-study coverage.</p>
-    <p class="excluded"><b>30 NOV</b> Rodrigo Duterte’s ICC trial opening · Shenzhou-23 landing in China (local date). Sunday undocking is #12.</p>
-    <div class="legend"><span><i class="badge OFFICIAL">OFFICIAL</i>attributable institution</span><span><i class="badge CONFIRMED">CONFIRMED</i>reported result</span><span><i class="badge REPORTED">REPORTED</i>outlet’s account</span><span><i class="badge CLAIM">CLAIM</i>speaker’s unverified assertion</span><span>Illustrations are drawings.</span></div>
-    <p class="tally" id="tally"></p>
+    <p class="excluded"><b>SAT 28 NOV · EXCLUDED</b> Kunar school blast · Russia’s 1,246-drone claim · Peru/Ecuador flood report · Yale calorie-study coverage.</p>
+    <p class="excluded"><b>MON 30 NOV · EXCLUDED</b> Duterte ICC trial opening · Shenzhou crew’s Beijing arrival. Landing: Sunday 21:21 UTC (#09), Monday in China.</p>
+    <div class="footer-bottom"><div class="legend"><span><b class="badge OFFICIAL">OFFICIAL</b>institution’s account</span><span><b class="badge CONFIRMED">CONFIRMED</b>reported result</span><span><b class="badge REPORTED">REPORTED</b>outlet’s account</span><span><b class="badge CLAIM">CLAIM</b>unverified assertion</span></div><p class="tally" id="tally">46 reports · 12 regions · 34 fields</p></div>
   </div>
 </footer>
 </main>
 <script>
 'use strict';
-const E=window.EDITION, esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const E=window.EDITION;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines=s=>esc(s).replace(/\n/g,'<br>');
-const mini={OFFICIAL:'O',CONFIRMED:'C',REPORTED:'R',CLAIM:'K'};
-function svg(body,label,w=460,h=218){return `<svg class="art" role="img" aria-label="${esc(label)}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><g stroke-linecap="round" stroke-linejoin="round">${body}</g></svg>`;}
-function person(x,y,color,scale=1){return `<g transform="translate(${x} ${y}) scale(${scale})" stroke="#161616" stroke-width="1.8"><path d="M-10 12Q0 2 10 12L15 44H-14Z" fill="${color}"/><path d="M-7 44L-12 65M7 44L14 65" fill="none" stroke-width="7"/><path d="M-10 16L-22 32M10 16L23 26" fill="none" stroke-width="6"/><circle cy="-1" r="10" fill="#C68960"/><path d="M-9 -5Q0 -16 10 -4L8 -10Q-1 -20 -10 -9Z" fill="#2B2926"/></g>`;}
-function scene(name,metric){
-let a='';
-if(name==='ballot'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V218H0Z"/><circle cx="411" cy="40" r="28" fill="#FFE4A3"/><path d="M0 112L17 102H383L402 112V182H0Z" fill="#E5C68C" stroke="#161616" stroke-width="2"/><path d="M22 94L190 46L366 94Z" fill="#D97706" stroke="#161616" stroke-width="2"/><path d="M49 94H338V102H49Z" fill="#F8E8C3" stroke="#161616" stroke-width="2"/>`;
-  for(let i=0;i<10;i++)a+=`<path d="M${40+i*31} 104h13v70h-13Z" fill="#FFF3D6" stroke="#A17D40" stroke-width="1.5"/><path d="M${44+i*31} 106v66" stroke="#C8AC75" stroke-width="3"/>`;
-  a+=`<path d="M0 183L460 161V218H0Z" fill="#7E9DAD"/><path d="M265 109L374 99L410 121L310 136Z" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/><path d="M265 109V181L310 200V136Z" fill="#9DB5C7" stroke="#161616" stroke-width="2.4"/><path d="M310 136L410 121V183L310 200Z" fill="#1D4ED8" stroke="#161616" stroke-width="2.4"/><path d="M306 116L370 109" stroke="#161616" stroke-width="4"/><path d="M321 65L357 69L353 117L316 114Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M327 93L335 101L347 83" stroke="#047857" stroke-width="5" fill="none"/><path d="M371 44L432 75L407 109L357 82L348 82L335 74L347 61L364 67Z" fill="#C68960" stroke="#161616" stroke-width="2"/><path d="M412 26L460 46V100L410 78L424 58Z" fill="#8E2424" stroke="#161616" stroke-width="2"/><path d="M20 198h134v8H20Z" fill="#1D4ED8"/><path d="M154 198h52v8h-52Z" fill="#047857"/>`;
-}else if(name==='health'){
-  a=`<path fill="#E6F4EA" d="M0 0H460V218H0Z"/><circle cx="365" cy="43" r="31" fill="#FFE4A3"/><path d="M0 90L45 52L80 83L126 37L166 82L210 49L240 89L302 46L342 85L397 51L460 93V218H0Z" fill="#88BFA8"/><path d="M14 110L214 85L246 103V190H14Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M0 110L112 66L251 100L243 116L112 85L9 122Z" fill="#047857" stroke="#161616" stroke-width="2"/><path d="M29 133H79V190H29Z" fill="#26716D" stroke="#161616" stroke-width="2"/><path d="M95 123H154V166H95Z" fill="#A8CDE6" stroke="#161616" stroke-width="2"/><path d="M176 121h38v38h-38Z" fill="#FFFFFF"/><path d="M191 125v30M180 140h30" stroke="#B91C1C" stroke-width="8"/><path d="M0 195Q170 157 460 192V218H0Z" fill="#B9CCA5"/>`;
-  a+=`<g transform="translate(284 53)" stroke="#161616" stroke-width="2"><path d="M-24 47Q-28 14-5 6Q20-8 36 22L39 50L47 120H-25Z" fill="#FFFFFF"/><path d="M-19 44Q-33 71-36 96L-24 100L-7 61M34 47L52 86L71 82L76 94L47 104L22 66" fill="#E9EFF5"/><ellipse cx="7" cy="31" rx="21" ry="25" fill="#FAFCF7"/><path d="M-9 19Q5 12 25 24L22 45L-9 45Z" fill="#9DCBDD"/><path d="M-8 34L23 34" stroke="#4D7791"/><path d="M-10 120L-14 151M25 120L31 151" stroke="#FFFFFF" stroke-width="18"/><path d="M-26 153H-3M19 153H41" stroke="#1F393F" stroke-width="8"/></g><g transform="translate(379 114)" stroke="#161616" stroke-width="2"><path d="M0 4H30V46Q15 57 0 46Z" fill="#FFFFFF"/><path d="M3 19H27V41H3Z" fill="#F3B842"/><path d="M-2 0H32V9H-2Z" fill="#1D4ED8"/><path d="M11 24h7v12h-7Z" fill="#B91C1C"/></g>`;
-}else if(name==='school'){
-  a=`<path fill="#FFF3D6" d="M0 0H460V218H0Z"/><circle cx="75" cy="39" r="28" fill="#F8C95D"/><path d="M0 101L58 54L99 91L147 59L204 105L252 71L320 108L391 76L460 112V218H0Z" fill="#8FAFA7"/><path d="M35 115L199 93L258 131L228 193H27Z" fill="#F5D0AE" stroke="#161616" stroke-width="2.2"/><path d="M20 116L123 67L222 111L205 129L120 89L29 130Z" fill="#B91C1C" stroke="#161616" stroke-width="2.2"/><path d="M67 127H104V165H67ZM135 124H164V174H135Z" fill="#274552" stroke="#161616" stroke-width="2"/><path d="M190 117L170 142L189 152L177 188" stroke="#70493B" stroke-width="4" fill="none"/><path d="M229 197L254 166L285 199L319 174L354 204Z" fill="#A48266" stroke="#161616" stroke-width="2"/><path d="M285 106Q264 82 281 63Q267 42 295 31Q288 12 316 8Q346 6 350 26Q378 29 366 55Q389 76 363 97L350 128Z" fill="#CEB89B"/><path d="M297 177L312 133L328 160L343 139L359 181Z" fill="#D97706"/><path d="M28 200Q200 181 460 197V218H0Z" fill="#CBBDA7"/><path d="M320 38L340 27L377 29L400 36L368 40L352 52L344 51L346 40Z" fill="#40545D"/>`;
-  a+=person(394,125,'#1D4ED8',.85)+person(434,149,'#B91C1C',.58);
-}else if(name==='nuclear'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><circle cx="398" cy="31" r="23" fill="#FFE4A3"/><path d="M0 92L80 45L135 73L193 47L280 86L348 57L460 85V150H0Z" fill="#87B7AD"/><path d="M0 129H460V150H0Z" fill="#1D4ED8"/><path d="M110 121Q137 75 126 36H183Q170 76 196 121Z" fill="#F2F0DF" stroke="#161616" stroke-width="2"/><path d="M229 121Q253 75 243 36H300Q287 77 314 121Z" fill="#D4DACC" stroke="#161616" stroke-width="2"/><path d="M119 36Q154 23 190 36M237 36Q272 24 307 36" fill="#FAFBF8" stroke="#161616" stroke-width="2"/><path d="M134 14Q162 2 184 16M248 12Q282-5 310 15" fill="none" stroke="#FFFFFF" stroke-width="11"/><path d="M30 88H85V123H30Z" fill="#F8E8C3" stroke="#161616" stroke-width="2"/><path d="M39 97L48 107L70 87" fill="none" stroke="#047857" stroke-width="7"/>`;
-}else if(name==='oil'){
-  a=`<path fill="#FFF3D6" d="M0 0H460V150H0Z"/><circle cx="348" cy="39" r="31" fill="#FFD17E"/><path d="M0 102Q105 48 229 104Q345 73 460 101V150H0Z" fill="#E5B565"/><path d="M42 126H221M81 126L119 48L151 126M118 49V28M81 58L190 32L202 53L94 78Z" stroke="#161616" stroke-width="8" fill="none"/><path d="M194 49L226 117M211 120H244" stroke="#161616" stroke-width="5"/><path d="M279 89Q279 69 310 69H390Q420 69 420 89V126H279Z" fill="#E8EEF1" stroke="#161616" stroke-width="2"/><path d="M300 72V126M330 72V126M360 72V126M390 72V126" stroke="#A6B8C6" stroke-width="3"/><path d="M0 133H460V150H0Z" fill="#9C7951"/>`;
-}else if(name==='city'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M10 54H80V142H10ZM91 20H159V142H91ZM179 71H244V142H179ZM266 35H328V142H266ZM350 63H448V142H350Z" fill="#7F9EAE" stroke="#161616" stroke-width="2"/><path d="M19 64H68M104 35H145M104 55H145M104 75H145M191 86H231M278 49H314M278 69H314M363 80H431" stroke="#DCEEFF" stroke-width="6"/><path d="M132 5L110 35L130 64L113 93L145 125" stroke="#343E43" stroke-width="6" fill="none"/><path d="M221 120L236 82L254 113L268 90L292 141H208Z" fill="#D97706"/><path d="M224 145L243 113L258 145Z" fill="#FFF3D6"/><path d="M0 143H460" stroke="#161616" stroke-width="5"/><path d="M329 18L341 26L360 27L346 33L339 46L334 31L317 28Z" fill="#3D4C54"/>`;
-}else if(name==='swiss'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M0 113L78 22L120 75L172 12L235 99L286 44L343 98L403 38L460 119V150H0Z" fill="#9FB8BA"/><path d="M44 65L78 22L106 59L88 53L76 61L65 54ZM145 49L172 12L203 58L182 45L171 51L158 39Z" fill="#FFFFFF"/><path d="M52 90H210V137H52Z" fill="#E0CAA1" stroke="#161616" stroke-width="2"/><path d="M43 90L130 53L218 90Z" fill="#9A6045" stroke="#161616" stroke-width="2"/><path d="M133 59V35" stroke="#161616" stroke-width="3"/><path d="M133 34H179V64H133Z" fill="#B91C1C"/><path d="M156 39V59M146 49H167" stroke="#FFFFFF" stroke-width="7"/><path d="M274 72H395V128H274Z" fill="#1D4ED8" stroke="#161616" stroke-width="2"/><path d="M287 72L378 61L399 72L300 84Z" fill="#F8F7EC" stroke="#161616" stroke-width="2"/><path d="M313 64L345 25L370 46L341 79Z" fill="#FFF3D6" stroke="#161616" stroke-width="2"/><path d="M332 50L338 57L353 42" stroke="#047857" stroke-width="5" fill="none"/>`;
-}else if(name==='boat'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M0 71L83 33L136 63L191 36L260 76H460V150H0Z" fill="#9AB8AE"/><path d="M0 87H460V150H0Z" fill="#287BA3"/><path d="M0 116Q60 99 120 116T240 116T360 116T480 116M0 139Q60 122 120 139T240 139T360 139T480 139" fill="none" stroke="#9ACDE0" stroke-width="3"/><path d="M194 93H426L393 128H229Z" fill="#FFFFFF" stroke="#161616" stroke-width="2"/><path d="M273 55H368V94H273Z" fill="#1D4ED8" stroke="#161616" stroke-width="2"/><path d="M290 63H337V82H290Z" fill="#DCEEFF"/><path d="M357 35V59M342 35H372" stroke="#161616" stroke-width="3"/><path d="M18 112L55 98H153L167 115L144 131H39Z" fill="#D97706" stroke="#161616" stroke-width="2"/>`;
-  for(let i=0;i<6;i++)a+=`<circle cx="${51+i*17}" cy="101" r="6" fill="#855E46" stroke="#161616"/><path d="M${45+i*17} 108h12v10h-12Z" fill="#F8C95D" stroke="#161616"/>`;
-}else if(name==='defence'){
-  a=`<path fill="#E6F4EA" d="M0 0H460V150H0Z"/><path d="M0 110Q160 75 460 103V150H0Z" fill="#DAB879"/><path d="M270 112V60H291V112M308 112V35H330V112M354 112V63H378V112M417 112V54H438V112" fill="#B49B72"/><path d="M132 15V131M28 28V132" stroke="#161616" stroke-width="3"/><path d="M29 29H117V87H29Z" fill="#047857"/><path d="M29 29H48V87H29Z" fill="#FFFFFF"/><path d="M88 44A16 16 0 1 0 88 72A13 13 0 1 1 88 44" fill="#FFFFFF"/><path d="M133 16H224V75H133Z" fill="#145A32"/><path d="M151 39H208M158 53H201" stroke="#FFFFFF" stroke-width="5"/><path d="M153 62H206" stroke="#FFF3D6" stroke-width="2"/><path d="M78 128L158 99L205 128L155 141Z" fill="#E4C5A5" stroke="#161616" stroke-width="2"/><path d="M132 118L158 103L190 124M141 123L164 111L193 129" stroke="#6E4935" stroke-width="2" fill="none"/>`;
-}else if(name==='crowd'){
-  a=`<path fill="#FFF3D6" d="M0 0H460V150H0Z"/><path d="M0 74H78V135H0ZM92 48H170V135H92ZM196 65H255V135H196ZM279 36H356V135H279ZM371 74H460V135H371Z" fill="#BCAC8B"/><path d="M0 136H460" stroke="#161616" stroke-width="6"/><path d="M230 26V93M231 27H284V58H231Z" fill="#047857" stroke="#161616" stroke-width="2"/><circle cx="258" cy="42" r="9" fill="#B91C1C"/>`;
-  for(let i=0;i<8;i++)a+=person(30+i*56,88-i%2*7,i%2?'#B91C1C':'#1D4ED8',.6);
-}else if(name==='talks'){
-  a=`<path fill="#DCEEFF" d="M0 0H460V150H0Z"/><path d="M279 103L298 39L323 83L348 55L375 105Z" fill="#91BBA9"/><path d="M20 101H438V139H20Z" fill="#D8C6A5" stroke="#161616" stroke-width="2"/><path d="M145 47H316V69H145Z" fill="#047857" stroke="#161616" stroke-width="2"/><path d="M231 26V48" stroke="#161616" stroke-width="3"/><path d="M231 27H286V56H231Z" fill="#1D4ED8"/><path d="M241 31L250 40M250 31L241 40M265 43l4-3 3 3-3 3Z" stroke="#FFF3D6" stroke-width="2"/>`;
-  a+=person(86,59,'#203847',.9)+person(365,59,'#8E2424',.9)+`<path d="M115 110H337L359 129H96Z" fill="#A77242" stroke="#161616" stroke-width="2"/><path d="M198 112H245L258 122H210Z" fill="#FFFFFF"/>`;
-}else if(name==='space'){
-  a=`<path fill="#173B64" d="M0 0H460V150H0Z"/><path d="M-20 147Q170 34 480 116V170H-20Z" fill="#1D4ED8"/><path d="M-20 147Q170 34 480 116" fill="none" stroke="#DCEEFF" stroke-width="7"/><path d="M30 136L71 106L115 103L127 116L163 99L195 109L222 94L254 109L308 96L359 113L384 109" stroke="#9CC8A6" stroke-width="12" fill="none"/><path d="M91 38L188 47L186 79L87 70ZM272 53L379 64L375 96L269 85Z" fill="#3F8EC5" stroke="#F4DFA7" stroke-width="2"/><path d="M119 41L116 73M149 44L146 76M307 57L303 88M340 60L337 92" stroke="#F4DFA7" stroke-width="1.5"/><path d="M186 46L213 34L269 50V89L211 91L185 79Z" fill="#E9E8D6" stroke="#161616" stroke-width="2"/><path d="M212 36V90M238 43V89" stroke="#9B9D97" stroke-width="2"/><path d="M333 27L352 10L378 15L390 35L377 46L350 41Z" fill="#FFFFFF" stroke="#161616" stroke-width="2"/><path d="M378 46L390 35L400 47L385 55Z" fill="#8E2424"/><path d="M280 28Q303 14 326 21" stroke="#FFE4A3" stroke-width="2" stroke-dasharray="5 5" fill="none"/>`;
-}else if(name==='tennis'){
-  a=`<path fill="#E6F4EA" d="M0 0H460V150H0Z"/><path d="M0 95H460V150H0Z" fill="#1D4ED8"/><path d="M80 149L151 69H337L408 149M118 110H373M178 70L149 149M306 70L337 149" stroke="#FFFFFF" stroke-width="3" fill="none"/><path d="M85 103H405" stroke="#161616" stroke-width="3"/><path d="M239 103V141" stroke="#DCEEFF" stroke-width="2"/><g transform="translate(33 11)" stroke="#161616" stroke-width="2"><path d="M7 11H58L54 48Q49 69 32 75Q15 69 10 48Z" fill="#D9A52A"/><path d="M9 20H-4Q-9 46 15 53M57 20H71Q75 46 51 53" fill="none" stroke-width="5"/><path d="M32 74V104M9 107H56" stroke="#D9A52A" stroke-width="8"/><path d="M15 13H25V48" stroke="#FFF3D6" stroke-width="5"/></g>`;
-  a+=person(278,62,'#1D4ED8',.7)+`<ellipse cx="323" cy="95" rx="10" ry="16" fill="none" stroke="#161616" stroke-width="3" transform="rotate(28 323 95)"/><path d="M316 110L309 121" stroke="#161616" stroke-width="4"/><circle cx="348" cy="70" r="4" fill="#FFD64D" stroke="#161616"/>`;
+function art(body,name,w=460,h=150){
+  const colors={spain:['#152E4D','#C16D5A'],hormuz:['#172E43','#6B514E'],kyiv:['#142E4B','#547B8B'],health:['#BFE5D4','#FBE8B3'],myanmar:['#FBCA7A','#CF8060'],swiss:['#AECFE5','#EEF3E9'],nuclear:['#8DBCD8','#DCEEFF'],cygnus:['#142D4E','#257AA3'],landing:['#8FB6C9','#F6CC8E'],tennis:['#102B4B','#427A8C'],racing:['#1C2A49','#9B6677'],strikes:['#20364B','#8B7271'],oil:['#F8D99A','#D7A16A']};
+  const c=colors[name];
+  return `<svg class="art" role="img" aria-label="${esc(name)} editorial drawing" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sky-${name}" x2="0" y2="1"><stop stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient><linearGradient id="shade-${name}" x2="0" y2="1"><stop stop-color="#102735" stop-opacity="0"/><stop offset="1" stop-color="#102735" stop-opacity=".97"/></linearGradient></defs><path d="M0 0H${w}V${h}H0Z" fill="url(#sky-${name})"/><g stroke-linecap="round" stroke-linejoin="round">${body}</g></svg>`;
 }
-const baseH=['ballot','health','school'].includes(name)?218:150;
-if(metric)a+=`<path d="M0 154H460V218H0Z" fill="#FFF3D6"/><text class="display" x="15" y="208" font-size="58">${esc(metric)}</text>`;
-return svg(a,name,460,baseH);
+function person(x,y,coat,scale=1,pose='stand'){
+  const arms=pose==='reach'?'M-10 19L-22 33L-30 17M10 19L24 2L19-7':'M-10 18L-18 39M10 18L20 35';
+  return `<g transform="translate(${x} ${y}) scale(${scale})"><path d="M-8 37L-12 61M8 37L13 61" fill="none" stroke="#193546" stroke-width="8"/><path d="M-11 10Q0 4 11 10L15 39Q0 46-15 39Z" fill="${coat}" stroke="#18323C" stroke-width="1.5"/><path d="${arms}" fill="none" stroke="${coat}" stroke-width="8"/><path d="M-10 62H-18M10 62H19" stroke="#162736" stroke-width="5"/><ellipse cy="0" rx="9" ry="11" fill="#CD986E"/><path d="M-9-2Q-10-16 4-12Q12-10 10 0L5-7L-4-6Z" fill="#2D292B"/><path d="M-6 2L-2 5M4 2H6" stroke="#7A5440" stroke-width="1"/></g>`;
 }
-function card(d,lead){return `<article class="story ${lead?'lead':''}" data-story="${d.id}"><div class="meta"><span class="place"><b class="number">${String(d.id).padStart(2,'0')}</b>${esc(d.place)}</span><span class="badge ${d.status}">${d.status}</span></div>${scene(d.scene,d.metric)}<h2>${lines(d.title)}</h2>${lead?`<p>${esc(d.fact)}</p><p class="why-label">WHY IT MATTERS</p><p>${esc(d.impact)}</p>`:`<p class="keyfact">${esc(d.fact)}</p>`}<div class="source"><b>${esc(d.source)}</b><time>${esc(d.time)}${lead||d.time.includes('event')?'':' UTC'}</time></div></article>`;}
+function scene(name){
+  let b='';
+  if(name==='spain'){
+    b='<circle cx="489" cy="42" r="25" fill="#F8C388" opacity=".55"/><path d="M0 74H30V51H66V84H88V65H114V103H0ZM395 93V47H430V64H455V31H480V78H508V58H550V91H581V57H622V88H640V166H395Z" fill="#26394B"/>';
+    for(let i=0;i<17;i++)b+=`<path d="M${20+i*35} ${80+i%3*9}h3v5" stroke="#F3C47B" stroke-width="2" opacity=".6"/>`;
+    b+='<path d="M0 185L640 155V230H0Z" fill="#405063"/><path d="M18 161L210 134L417 162L404 174L19 190Z" fill="#ADB1A8"/><path d="M39 83H391V157H39Z" fill="#C7B391"/><path d="M37 84L214 23L397 83Z" fill="#D5BC91" stroke="#172F43" stroke-width="2"/><path d="M64 76L213 38L364 76Z" fill="#F6DCAC"/><path d="M98 72L214 45L328 72Z" fill="#A98A65"/><path d="M44 88H387V96H44Z" fill="#FFF0CD"/>';
+    for(let i=0;i<10;i++)b+=`<path d="M${59+i*31} 96h15v61h-15Z" fill="#F4D9A4"/><path d="M${60+i*31} 97v57" stroke="#FFF3D6" stroke-width="3"/><path d="M${71+i*31} 98v57" stroke="#9F805E" stroke-width="3"/>`;
+    b+='<path d="M171 104H250V156H171Z" fill="#4F4B49"/><path d="M189 104V155M226 104V155" stroke="#D5B991" stroke-width="4"/><path d="M25 159H408V165H25ZM18 169H416V174H18Z" fill="#E4CDA4"/><path d="M218 19V-2" stroke="#F8E8C3" stroke-width="2"/><path d="M219 0H262V20H219Z" fill="#B91C1C"/><path d="M219 6H262V14H219Z" fill="#F8BB4A"/><path d="M429 105L531 87L597 111L497 137Z" fill="#E8E5DA" stroke="#132B40" stroke-width="2"/><path d="M429 105V189L498 218V137Z" fill="#68879D" stroke="#132B40" stroke-width="2"/><path d="M498 137L597 111V189L498 218Z" fill="#23507B" stroke="#132B40" stroke-width="2"/><path d="M467 109L535 100" stroke="#142D42" stroke-width="5"/><path d="M467 53L516 61L508 111L459 102Z" fill="#FFFAEB" stroke="#162E43" stroke-width="2"/><path d="M474 82L484 91L501 72" fill="none" stroke="#047857" stroke-width="5"/><path d="M543 9L640 44V91L594 75L575 79L541 65L516 63L507 55L513 44L542 50L564 41Z" fill="#D3A07D" stroke="#593D36" stroke-width="2"/><path d="M585 0L640 17V74L573 44Z" fill="#8E2424"/><path d="M0 143H640V230H0Z" fill="url(#shade-spain)"/>';
+    return art(b,name,640,230);
+  }
+  if(name==='hormuz'){
+    b='<path d="M0 90L61 66L108 77L158 58L229 88H640V230H0Z" fill="#344854"/><path d="M640 96L603 73L575 74L534 63L496 84L474 98Z" fill="#6D6260"/><path d="M0 105Q185 82 640 103V230H0Z" fill="#214957"/><path d="M0 119L121 106M489 117L640 108M31 140L158 123M442 139L621 124M0 177L107 162M530 176L640 161" stroke="#6C8C8D" stroke-width="2"/><path d="M122 128L477 128L500 139L465 168L176 174L144 157Z" fill="#161E2C" stroke="#102536" stroke-width="2"/><path d="M155 144L474 140L464 158L177 166Z" fill="#8C3B33"/><path d="M158 124H478V132H158Z" fill="#A6A49A"/><path d="M177 110H390V124H177Z" fill="#8D8273"/><path d="M188 105V125M224 105V124M259 105V124M296 105V124M333 105V124M371 105V124" stroke="#B0ADA0" stroke-width="2"/><path d="M408 91H457V124H408Z" fill="#C2C4B5"/><path d="M415 92V76H447V93" fill="#D8D8C8"/><path d="M422 82H441M415 105H450" stroke="#304C5B" stroke-width="5"/><path d="M437 74V49M429 57H453" stroke="#C0C3B3" stroke-width="2"/><path d="M277 126Q251 108 268 88Q240 78 260 58Q242 32 263 20Q278 5 297 18Q324 9 334 33Q359 34 350 55Q369 73 351 90L337 119Z" fill="#454347"/><path d="M284 124Q264 102 281 88L284 65L301 86L310 48L323 82Q345 98 328 125Z" fill="#E35B36"/><path d="M292 126L287 105L299 89L307 110L320 88L323 126Z" fill="#FFC55D"/><path d="M295 151L319 151L339 190L292 183L306 169Z" fill="#F79A4B" opacity=".4"/><path d="M17 97H111L99 112H36Z" fill="#1B2A39"/><path d="M68 79H91V98H68Z" fill="#899A9E"/><path d="M503 101H621L605 114H523Z" fill="#172B3D"/><path d="M578 85H601V103H578Z" fill="#9CA5A0"/><g fill="#0C2936" stroke="#7E999C" stroke-width="2"><circle cx="565" cy="172" r="11"/><path d="M565 155V150M565 189V194M548 172H543M582 172H587M553 160L548 155M577 184L582 189M577 160L582 155M553 184L548 189"/></g><path d="M0 145H640V230H0Z" fill="url(#shade-hormuz)"/>';
+    return art(b,name,640,230);
+  }
+  if(name==='kyiv'){
+    b='<circle cx="319" cy="34" r="16" fill="#F8EBD3" opacity=".85"/><path d="M0 131H29V79H67V108H84V53H121V112H151V82H189V120H219V71H258V116H297V94H340V128H400V230H0Z" fill="#2B4A60"/>';
+    for(let i=0;i<17;i++)b+=`<path d="M${12+i*22} ${99-i%2*15}h3v6" stroke="#EACB8D" stroke-width="2"/>`;
+    b+='<path d="M142 100V58H170V100M202 102V45H228V102" fill="#A5B2A8"/><path d="M139 59Q139 42 156 36Q173 42 173 59ZM199 46Q199 29 215 23Q231 29 231 46Z" fill="#D4AF5B"/><path d="M156 35V24M215 23V11" stroke="#D4AF5B" stroke-width="2"/><path d="M0 156Q89 111 172 135Q275 104 387 135L451 230H0Z" fill="#A5B5B2"/><path d="M0 164L57 147L103 152L126 135L182 146L219 131L274 146L305 133L366 151L406 141" stroke="#EED9A1" stroke-width="5" fill="none" stroke-dasharray="9 4"/><path d="M59 127V15" stroke="#E7DED0" stroke-width="3"/><path d="M61 18Q100 4 135 22V53Q100 36 61 50Z" fill="#1D4ED8"/><path d="M61 50Q100 36 135 53V84Q100 68 61 82Z" fill="#F9CD4E"/><path d="M395 230L409 143Q419 120 450 112L486 106L533 118Q564 129 577 158L607 230Z" fill="#14594F" stroke="#143642" stroke-width="2"/><path d="M448 116L480 150L518 116L533 128L505 160L487 176L458 154L429 129Z" fill="#23685B"/><path d="M482 147V230M423 160L413 225M547 158L570 224" stroke="#0D3C3D" stroke-width="3"/><path d="M467 110V90H512V115L489 135Z" fill="#BF8968"/><path d="M445 51Q447 16 482 12Q522 10 533 42L529 80Q522 105 495 116Q465 111 453 87Z" fill="#D6A17C" stroke="#694A3A" stroke-width="2"/><path d="M446 58L443 39Q449 9 482 5Q515 4 530 25L536 50L521 41L510 26L483 31L460 28L455 54Z" fill="#393A36"/><path d="M455 78L468 84L480 81L490 90L509 80L526 76L524 95L510 112L489 120L467 108Z" fill="#655142"/><path d="M469 56L479 54M503 54L515 56" stroke="#69503E" stroke-width="3"/><path d="M471 64H477M504 63H510" stroke="#243943" stroke-width="2"/><path d="M490 65L486 79L495 80M483 98H501" stroke="#9E694F" stroke-width="2" fill="none"/><path d="M515 164L546 169V195H514Z" fill="#0F4D47"/><path d="M521 169H537" stroke="#A4B3A0" stroke-width="2"/><path d="M0 144H640V230H0Z" fill="url(#shade-kyiv)"/>';
+    return art(b,name,640,230);
+  }
+  if(name==='health'){
+    b='<circle cx="381" cy="40" r="28" fill="#FFF0BF"/><path d="M0 83L45 42L77 76L126 32L169 72L214 47L257 88L311 40L369 85L412 46L460 90V150H0Z" fill="#6BA68F"/><path d="M19 83L149 62L251 87V139H19Z" fill="#E5D8B5"/><path d="M7 84L137 47L260 80L250 91L139 63L14 95Z" fill="#16705D" stroke="#164A46" stroke-width="2"/><path d="M36 101H78V139H36Z" fill="#244C52"/><path d="M98 94H155V125H98Z" fill="#ADD4E0" stroke="#547D7D" stroke-width="2"/><path d="M178 92H217V126H178Z" fill="#FFF8E4"/><path d="M197 98V120M187 109H208" stroke="#B91C1C" stroke-width="7"/><path d="M0 142Q174 123 460 137V150H0Z" fill="#73977B"/><g transform="translate(293 31)"><path d="M-18 45Q-26 12-8 3Q11-7 27 8Q38 25 28 47L41 101H-24Z" fill="#F6F8E9" stroke="#39727A" stroke-width="2"/><ellipse cx="7" cy="27" rx="17" ry="22" fill="#DCEBE6"/><path d="M-6 16Q8 11 23 21L20 36H-6Z" fill="#6EAEBB" stroke="#225565" stroke-width="2"/><path d="M-6 37H22V48H-6Z" fill="#BBD7D2"/><path d="M-13 57L-29 88L-44 84M29 55L48 76L62 68" stroke="#EDF7EF" stroke-width="12" fill="none"/><path d="M6 53V101" stroke="#A4BCB4" stroke-width="2"/><path d="M-17 103V119M30 103V119" stroke="#E7EEE0" stroke-width="13"/></g><path d="M369 100H401V141H369Z" fill="#FFF4D3" stroke="#214C52" stroke-width="2"/><path d="M365 95H405V104H365Z" fill="#1D4ED8"/><path d="M379 115H391V129H379Z" fill="#B91C1C"/>';
+  }else if(name==='myanmar'){
+    b='<circle cx="73" cy="45" r="22" fill="#FFE4A3"/><path d="M0 90L50 51L104 86L156 57L215 97L267 61L326 92L385 54L460 97V150H0Z" fill="#A07F6B"/><path d="M24 88L148 68L245 99L217 141H22Z" fill="#EDBA8F" stroke="#5B4E42" stroke-width="2"/><path d="M14 85L128 46L238 79L230 93L128 60L18 101Z" fill="#A83F32"/><path d="M48 97H77V126H48ZM101 94H128V140H101Z" fill="#3D4D50"/><path d="M186 84L171 104L192 114L179 140" stroke="#755441" stroke-width="3" fill="none"/><path d="M262 121Q242 103 254 87Q237 67 256 54Q247 28 270 22Q292 12 305 33Q329 29 337 49Q356 58 340 78Q358 101 335 119Z" fill="#9E8573"/><path d="M272 140L283 110L294 128L309 102L328 142Z" fill="#D56D33"/><path d="M286 141L294 123L308 141Z" fill="#FFC55D"/><path d="M306 36L326 29L349 31L374 36L348 40L333 49L326 47L329 40Z" fill="#485765"/><path d="M7 144L219 136L259 148H460V150H0Z" fill="#B59470"/>';
+    b+=person(386,91,'#1D4ED8',.74,'reach')+person(426,108,'#8E2424',.49);
+  }else if(name==='swiss'){
+    b='<path d="M0 106L71 23L119 75L174 9L239 95L285 42L347 96L409 24L460 100V150H0Z" fill="#829EAA"/><path d="M43 56L71 23L99 62L77 48L66 57ZM143 47L174 9L210 60L181 42L166 50L160 37ZM382 56L409 24L438 65L411 49L400 60Z" fill="#FFF9EB"/><path d="M36 94H261V137H36Z" fill="#D9C29D" stroke="#6D7168" stroke-width="1.5"/><path d="M63 88H239V97H63Z" fill="#ECE0BF"/><path d="M129 88V71Q135 52 150 51Q167 53 172 71V88Z" fill="#6B9181"/><path d="M151 50V34" stroke="#DDE8D5" stroke-width="2"/>';
+    for(let i=0;i<12;i++)b+=`<path d="M${51+i*16} 104v24" stroke="#8B8974" stroke-width="5"/>`;
+    b+='<path d="M286 100L377 85L429 101L337 120Z" fill="#FFF6DA" stroke="#315367" stroke-width="2"/><path d="M286 100V135L337 149V120Z" fill="#7EA3B0"/><path d="M337 120L429 101V135L337 149Z" fill="#1D4ED8"/><path d="M313 98L374 90" stroke="#203E50" stroke-width="4"/><path d="M322 85L347 47L379 66L356 103Z" fill="#FFF8E4" stroke="#30566A" stroke-width="2"/><path d="M336 78L344 85L362 66" stroke="#047857" stroke-width="5" fill="none"/><path d="M21 43V117" stroke="#254553" stroke-width="2"/><path d="M23 43H70V75H23Z" fill="#B91C1C"/><path d="M47 48V70M36 59H58" stroke="#fff" stroke-width="7"/>';
+  }else if(name==='nuclear'){
+    b='<path d="M0 83L40 50L95 80L143 42L205 84L266 55L325 86L388 50L460 86V150H0Z" fill="#6A9C8B"/><path d="M0 115H460V150H0Z" fill="#327A9C"/><path d="M63 108H364V133H63Z" fill="#B8C6B8"/><path d="M115 106V77Q115 51 141 51Q168 51 168 77V106ZM226 106V75Q226 48 253 48Q280 48 280 75V106Z" fill="#EDF1E6" stroke="#5E7E7E" stroke-width="2"/><path d="M123 81H160M234 78H272" stroke="#B1C9C6" stroke-width="2"/><path d="M179 94H217V121H179Z" fill="#668FA1"/><path d="M329 45L307 122M329 45L353 122M313 76H345M308 99H351M317 59H341M296 83H363" stroke="#2D5D6E" stroke-width="2" fill="none"/><path d="M298 83L400 62L460 71" stroke="#385B6B" fill="none"/><path d="M19 94H77V135H19Z" fill="#FFF4D2" stroke="#315664" stroke-width="2"/><path d="M28 114L39 122L65 100" stroke="#047857" stroke-width="5" fill="none"/><path d="M0 138Q47 131 94 139T188 139T282 139T376 139T470 139" fill="none" stroke="#B7D9DF" stroke-width="2"/>';
+  }else if(name==='cygnus'){
+    b='<path d="M-30 161Q161 53 487 116V170Z" fill="#1D5E9E"/><path d="M-30 161Q161 53 487 116" stroke="#ADE1EB" stroke-width="6" fill="none"/><path d="M50 143L104 112L157 118L199 102L227 115L275 104L314 124L365 111L408 125" stroke="#6BA495" stroke-width="11" fill="none"/><path d="M77 47L178 29L185 67L85 85ZM284 23L394 4L402 42L292 61Z" fill="#3F78A0" stroke="#E8CE8F" stroke-width="2"/>';
+    for(let i=0;i<4;i++)b+=`<path d="M${94+i*24} ${44-i*4}l7 36M${300+i*24} ${20-i*4}l7 36" stroke="#D7C58E" stroke-width="1.5"/>`;
+    b+='<path d="M177 33L199 22L276 12L295 26L302 59L280 72L200 82L183 67Z" fill="#DCE3DE" stroke="#152E47" stroke-width="2"/><path d="M199 24L206 80M217 21L224 77M265 15L273 73M279 19L288 68" stroke="#8DA5AD" stroke-width="2"/><path d="M226 24L251 21L260 66L233 70Z" fill="#F7EDD3"/><path d="M303 45L327 42" stroke="#E7D8AB" stroke-width="3"/><path d="M327 42L339 33L357 39L354 52L335 53Z" fill="#C0D6D7"/><path d="M35 29h2M421 73h2M67 104h2M401 44h2M262 95h2M349 17h2" stroke="#FAEDD5" stroke-width="2"/>';
+  }else if(name==='landing'){
+    b='<path d="M0 99L64 80L117 94L172 77L220 93L275 80L328 98L381 82L460 99V150H0Z" fill="#B0997F"/><path d="M0 120Q176 97 460 116V150H0Z" fill="#C9AF83"/><path d="M194 69Q203 17 262 15Q322 17 333 69Q316 61 303 69Q289 60 277 68Q260 60 247 69Q232 59 219 69Q206 60 194 69Z" fill="#F9F3DE" stroke="#8E5F51" stroke-width="1.5"/><path d="M217 66Q224 20 246 17L247 67M279 17Q304 33 306 66" fill="#C45748"/><path d="M195 70L258 126M219 70L260 126M246 70L261 126M278 70L262 126M305 70L264 126M331 70L265 126" stroke="#6F6961" stroke-width="1"/><path d="M249 121L270 121L282 140Q262 148 240 140Z" fill="#756A62" stroke="#2C4854" stroke-width="2"/><path d="M246 136L276 136" stroke="#C6B9A4" stroke-width="3"/><path d="M348 115H414L429 126V140H342Z" fill="#395B68"/><path d="M361 106H397L409 119H354Z" fill="#789497"/><path d="M369 108H392V117H369Z" fill="#C8E2E5"/><circle cx="356" cy="140" r="7" fill="#233944"/><circle cx="412" cy="140" r="7" fill="#233944"/><path d="M0 146Q132 136 223 145M288 146L336 141" stroke="#A38962" fill="none"/>';
+    b+=person(61,94,'#2B6A97',.65)+person(99,96,'#28648E',.62)+person(137,95,'#2B6A97',.64);
+  }else if(name==='tennis'){
+    b='<path d="M0 39H460V150H0Z" fill="#173E58"/><path d="M0 84H460V150H0Z" fill="#2368A3"/><path d="M131 149L178 73H402L451 149M153 111H427M204 73L179 149M374 73L401 149" stroke="#DCEEFF" stroke-width="2" fill="none"/><path d="M145 104H434" stroke="#D7DFD2" stroke-width="2"/><path d="M152 108H427M152 113H427M152 118H427" stroke="#A8BEBE" stroke-width=".7"/><path d="M28 41H112L106 78Q99 102 70 110Q42 102 35 78Z" fill="#F2C868" stroke="#7A6944" stroke-width="2"/><path d="M31 50H15Q7 82 38 88M110 50H127Q136 81 104 88" fill="none" stroke="#D9BA73" stroke-width="7"/><path d="M69 109V129M43 133H96" stroke="#D9BA73" stroke-width="8"/><path d="M43 45L49 79Q54 94 65 97" stroke="#FFF0BA" stroke-width="6" fill="none"/><path d="M160 57H190V65H160Z" fill="#047857"/><path d="M190 57H220V65H190Z" fill="#fff"/><path d="M220 57H250V65H220Z" fill="#B91C1C"/>';
+    b+=person(325,74,'#2C8DB3',.72,'reach')+'<ellipse cx="356" cy="58" rx="9" ry="14" transform="rotate(28 356 58)" fill="none" stroke="#D6DFD8" stroke-width="3"/><path d="M350 71L342 82" stroke="#263C4A" stroke-width="3"/><circle cx="388" cy="67" r="4" fill="#ECD44B"/>';
+  }else if(name==='racing'){
+    b='<path d="M0 93Q221 67 460 94V150H0Z" fill="#756D76"/><path d="M0 120L460 97V150H0Z" fill="#2D3C4C"/><path d="M0 148L460 119" stroke="#C4C9BC" stroke-width="2"/><path d="M0 139L460 108" stroke="#7F939A" stroke-width="1"/>';
+    for(let i=0;i<6;i++)b+=`<path d="M${23+i*78} 92V49Q${30+i*78} 33 ${40+i*78} 44" fill="none" stroke="#B3BAC0" stroke-width="2"/><path d="M${35+i*78} 43h13" stroke="#FFF1C7" stroke-width="4"/>`;
+    b+='<path d="M114 115L158 97L252 89L303 99L346 107L348 127L130 132Z" fill="#4C7F86" stroke="#152E40" stroke-width="2"/><path d="M166 99L203 78L249 79L266 97Z" fill="#172B3B"/><path d="M183 95L205 84H242L253 94Z" fill="#7BA6AA"/><ellipse cx="221" cy="84" rx="10" ry="8" fill="#F2C452"/><path d="M208 82Q229 65 243 88" stroke="#263D4A" stroke-width="4" fill="none"/><path d="M264 100L319 107L335 116L265 122Z" fill="#C4D4CD"/><path d="M134 120L329 112" stroke="#19C9BC" stroke-width="4"/><path d="M119 111H157V119H119ZM320 105H367V113H320Z" fill="#142736"/><path d="M125 101H161V109H125Z" fill="#A5BDB9"/><path d="M132 106V120M152 106V120" stroke="#163343" stroke-width="4"/><g fill="#152736" stroke="#66818A" stroke-width="3"><ellipse cx="163" cy="126" rx="22" ry="16"/><ellipse cx="302" cy="120" rx="22" ry="17"/></g><path d="M151 126H175M290 120H314" stroke="#8BA7AD" stroke-width="3"/><path d="M20 132L102 128M378 118L450 113" stroke="#B5BDB5" stroke-width="2"/>';
+  }else if(name==='strikes'){
+    b='<path d="M16 66H86V145H16ZM103 42H172V145H103ZM188 71H252V145H188ZM278 52H341V145H278ZM362 76H448V145H362Z" fill="#5A7583" stroke="#243E4E" stroke-width="2"/>';
+    for(let i=0;i<6;i++)b+=`<path d="M${27+i*68} 86h15v8M${27+i*68} 110h15v8" stroke="#AEC4C5" stroke-width="3"/>`;
+    b+='<path d="M139 43L122 68L138 85L123 108L144 138" stroke="#253A49" stroke-width="5" fill="none"/><path d="M201 146L222 106L235 128L251 101L277 146Z" fill="#D7703F"/><path d="M220 146L235 124L246 146Z" fill="#FAD49A"/><path d="M224 104Q200 84 211 72Q191 51 213 39Q217 22 239 31Q261 22 271 45Q293 60 273 76L267 108Z" fill="#6D6A6D" opacity=".8"/><path d="M372 142L386 52L404 142M381 82H397M376 109H402M368 90H412" stroke="#263D4C" stroke-width="2" fill="none"/><path d="M326 136H365V149H326Z" fill="#B94C3B"/><path d="M345 126H357L368 138H345Z" fill="#D5D7C8"/><circle cx="336" cy="147" r="5" fill="#243B49"/><circle cx="359" cy="147" r="5" fill="#243B49"/>';
+  }else if(name==='oil'){
+    b='<circle cx="379" cy="55" r="31" fill="#FFE9B2"/><path d="M0 109Q110 69 237 107Q351 70 460 101V150H0Z" fill="#C99A62"/><path d="M40 139H234M76 136L121 55L159 136M121 57V34M74 63L203 33L214 55L90 82Z" stroke="#2C3F47" stroke-width="7" fill="none"/><path d="M199 55L226 132M212 136H244" stroke="#2C3F47" stroke-width="4" fill="none"/><path d="M271 94Q271 74 301 74H415Q442 74 442 94V139H271Z" fill="#D8DECF" stroke="#536A6E" stroke-width="2"/><path d="M283 87Q350 68 432 87" stroke="#F8F1DB" stroke-width="3" fill="none"/><path d="M295 89V137M327 85V137M360 84V137M393 86V137M423 90V137" stroke="#9DB2B0" stroke-width="2"/><path d="M251 53V121M250 54H267V91H250Z" stroke="#6C7C76" stroke-width="3" fill="#D9DFCB"/><path d="M0 146H460" stroke="#8A795C" stroke-width="6"/>';
+  }
+  return art(b,name);
+}
+function card(d,lead){
+  const number=String(d.id).padStart(2,'0');
+  const panel=lead?`<div class="art-panel">${scene(d.scene)}<div class="callout"><strong>${esc(d.metric)}</strong><span>${esc(d.metricLabel)}</span></div></div>`:`<div class="art-panel">${scene(d.scene)}<div class="art-labels"><span class="identity"><b class="number">${number}</b><b class="metric">${esc(d.metric)}</b></span><span class="badge ${d.status}">${d.status}</span></div></div>`;
+  return `<article class="story ${lead?'lead':''}" data-story="${d.id}" aria-label="${esc(d.place)}: ${esc(d.title.replace(/\n/g,' '))}">${lead?`<div class="meta"><span class="place"><b class="number">${number}</b>${esc(d.place)}</span><span class="badge ${d.status}">${d.status}</span></div>`:''}${panel}<h2>${lines(d.title)}</h2><p class="${lead?'summary':'keyfact'}">${lines(d.fact)}</p><div class="source"><b>${esc(d.source)}</b><time>${esc(d.time)}${lead?'':' UTC'}</time></div></article>`;
+}
 function map(){
- const project=([lon,lat])=>[12+(lon+180)/360*436,12+(83-lat)/143*191];
- let body='<rect x="0" y="0" width="460" height="223" fill="#DCEEFF"/>';
- for(const lat of [-30,0,30,60]){let y=project([0,lat])[1];body+=`<path d="M12 ${y}H448" stroke="#B7CDD8" stroke-width=".7"/>`;}
- for(const lon of [-120,-60,0,60,120]){let x=project([lon,0])[0];body+=`<path d="M${x} 12V203" stroke="#B7CDD8" stroke-width=".7"/>`;}
- body+='<image href="world-coastline.svg" x="0" y="0" width="460" height="223"/>';
- E.locations.slice(13).forEach((ll,i)=>{const [x,y]=project(ll);body+=`<circle data-dot="${i+14}" cx="${x}" cy="${y}" r="2.8" fill="#8E2424" stroke="#FFFFFF" stroke-width=".65"/>`;});
- const offsets=[[-34,-17],[-13,25],[0,27],[25,-2],[2,21],[17,-25],[-13,-33],[25,15],[-18,-17],[-9,5],[-11,-9],[7,-24],[7,28]];
- E.locations.slice(0,13).forEach((ll,i)=>{let [x,y]=project(ll),[dx,dy]=offsets[i],cx=x+dx,cy=y+dy;body+=`<path d="M${x} ${y}L${cx} ${cy}" stroke="#8E2424" stroke-width="1.1"/><circle cx="${x}" cy="${y}" r="2.2" fill="#8E2424"/><circle data-pin="${i+1}" cx="${cx}" cy="${cy}" r="10.5" fill="#8E2424" stroke="#FFFFFF" stroke-width="1.4"/><text x="${cx}" y="${cy+4.3}" text-anchor="middle" style="fill:#fff;font-family:Inter;font-size:12px;font-weight:700">${i+1}</text>`;});
- return `<aside class="story mapcard"><h2>Where it happened</h2><p class="mapintro">Pictures 1–13 · Dots 14–43</p><svg class="world" viewBox="0 0 460 223" role="img" aria-label="World locator with thirteen numbered pins and thirty report dots" xmlns="http://www.w3.org/2000/svg">${body}</svg><div class="map-key">${['Spain','DR Congo','Myanmar','Taiwan','OPEC+','Ukraine','Swiss vote','Crete','Pakistan','Bangladesh','New Zealand','China orbit','Italy'].map((s,i)=>`<span><b>${i+1}</b>${s}</span>`).join('')}</div><p class="mapnote">Locations include reporting and research origins.<br>#12 marks China; the spacecraft is in orbit.</p></aside>`;
+  const project=([lon,lat])=>[12+(lon+180)/360*436,12+(83-lat)/143*191];
+  let b='<defs><filter id="coastline-contrast" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.356 0 0 0 -.596 0 1.141 0 0 -.303 0 0 .815 0 -.03 0 0 0 1 0"/></filter></defs><rect width="460" height="223" fill="#DCEEFF"/>';
+  for(const lat of [-30,0,30,60])b+=`<path d="M12 ${project([0,lat])[1]}H448" stroke="#AAC5D0" stroke-width=".6"/>`;
+  for(const lon of [-120,-60,0,60,120])b+=`<path d="M${project([lon,0])[0]} 12V203" stroke="#AAC5D0" stroke-width=".6"/>`;
+  b+='<image href="world-coastline.svg" width="460" height="223" filter="url(#coastline-contrast)"/>';
+  E.locations.slice(13).forEach((ll,i)=>{const [x,y]=project(ll);b+=`<circle data-dot="${i+14}" cx="${x}" cy="${y}" r="3.3" fill="#8E2424" stroke="#fff" stroke-width=".8"/>`;});
+  const offsets=[[-29,-9],[31,18],[19,-23],[-3,26],[-18,25],[-1,-28],[24,8],[-12,-6],[18,-23],[-13,21],[-16,0],[-8,10],[22,-19]];
+  E.locations.slice(0,13).forEach((ll,i)=>{const [x,y]=project(ll),[dx,dy]=offsets[i],cx=x+dx,cy=y+dy;b+=`<path d="M${x} ${y}L${cx} ${cy}" stroke="#7B2828" stroke-width="1.6"/><circle cx="${x}" cy="${y}" r="2.1" fill="#8E2424"/><circle data-pin="${i+1}" cx="${cx}" cy="${cy}" r="11.3" fill="#8E2424" stroke="#fff" stroke-width="1.7"/><text x="${cx}" y="${cy+4.4}" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">${i+1}</text>`;});
+  const key=['Spain','Hormuz','Kyiv offer','DR Congo','Myanmar','Swiss vote','Taiwan','Florida launch','China landing','Bologna','Qatar GP','Ukraine strikes','OPEC+ / Riyadh'];
+  return `<h2>Where it happened</h2><p class="mapintro">Numbered pins 1–13 · report dots 14–46</p><div class="atlas"><svg class="world" viewBox="0 0 460 223" role="img" aria-label="Geographic world map: thirteen numbered pins and thirty-three report dots" xmlns="http://www.w3.org/2000/svg">${b}</svg><div class="map-key">${key.map((s,i)=>`<span><b>${String(i+1).padStart(2,'0')}</b>${esc(s)}</span>`).join('')}</div></div><div class="map-detail"><p><strong>13 illustrated reports</strong>Pictures identify the lead events.<br>Scenes are editorial drawings.</p><p><strong>33 additional reports</strong>Dots locate the briefs at right.<br>Some share the same location.</p></div><p class="mapnote">Times UTC; report/update = publication. Sunday reports can cover earlier events.<br>Pin 13 uses Riyadh as a locator for the OPEC+ video meeting.</p>`;
 }
-document.getElementById('leads').innerHTML=E.leads.map(d=>card(d,true)).join('')+map();
+document.getElementById('leads').innerHTML=E.leads.map(d=>card(d,true)).join('');
 document.getElementById('medium').innerHTML=E.cards.map(d=>card(d,false)).join('');
-document.getElementById('briefs').innerHTML=[0,1,2].map(c=>`<div class="brief-column">${E.briefs.slice(c*10,c*10+10).map(([id,copy,outlet,status])=>`<div class="brief" data-story="${id}"><b class="id">${id}</b><span class="copy">${esc(copy)}</span><span class="outlet">· ${esc(outlet)}</span><b class="mini ${status}" aria-label="${status}">${mini[status]}</b></div>`).join('')}</div>`).join('');
-const counts={OFFICIAL:0,CONFIRMED:0,REPORTED:0,CLAIM:0};[...E.leads,...E.cards,...E.briefs.map(b=>({status:b[3]}))].forEach(d=>counts[d.status]++);
-document.getElementById('tally').textContent=`43 reports · 11 regions · 20 fields · ${counts.OFFICIAL} official / ${counts.CONFIRMED} confirmed / ${counts.REPORTED} reported / ${counts.CLAIM} claims. Dates distinguish new Sunday reports from earlier events; full evidence in the ledger.`;
+document.getElementById('locator').innerHTML=map();
+function briefCopy(copy){const at=copy.indexOf(':');return at<0?esc(copy):`<strong>${esc(copy.slice(0,at+1))}</strong>${esc(copy.slice(at+1))}`;}
+document.getElementById('briefs').innerHTML=[E.briefs.slice(0,17),E.briefs.slice(17)].map(column=>`<div class="brief-column">${column.map(([id,copy,outlet,status])=>`<div class="brief" data-story="${id}"><b class="id">${id}</b><span class="copy">${briefCopy(copy)}</span><span class="outlet">· ${esc(outlet)}</span><b class="badge ${status}">${status}</b></div>`).join('')}</div>`).join('');
 window.READY=true;
 </script>
 </body>
